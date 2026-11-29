@@ -2,7 +2,7 @@ name: Actualizar IPTV
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 8 * * *'
+    - cron: '0 */6 * * *'
   push:
     branches: [main]
     paths:
@@ -171,8 +171,11 @@ jobs:
               item = cache.get(clave(u), {})
               dias = 3 if item.get('estado') == 'error' else 30
               return now - item.get('fecha', 0) < dias * 86400
-          lote = [u for u in pendientes if not vigente(u)][:200]
-          with ThreadPoolExecutor(max_workers=4) as pool:
+          # Priorizar entradas nunca analizadas antes de reintentar errores.
+          candidatos = [u for u in pendientes if not vigente(u)]
+          candidatos.sort(key=lambda u: clave(u) in cache)
+          lote = candidatos[:1000]
+          with ThreadPoolExecutor(max_workers=8) as pool:
               for u, estado in zip(lote, pool.map(analizar, lote)):
                   cache[clave(u)] = {'estado': estado, 'fecha': now}
           recuperados = Counter()
