@@ -132,7 +132,7 @@ jobs:
                                   nuevos += 1
 
                               if prioridad or es_latino(
-                                  bloque[0]
+                                  ' '.join(bloque + [linea])
                               ):
                                   latino.add(linea)
 
