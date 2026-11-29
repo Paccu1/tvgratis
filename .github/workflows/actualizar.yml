@@ -29,6 +29,7 @@ jobs:
           fuentes = [
               "https://iptv-org.github.io/iptv/countries/pe.m3u",
               "https://iptv-org.github.io/iptv/index.category.m3u",
+              "https://iptv-org.github.io/iptv/index.m3u",
               "https://i.mjh.nz/PlutoTV/all.m3u8"
           ]
 
@@ -36,38 +37,54 @@ jobs:
           resultado = ["#EXTM3U"]
 
           for fuente in fuentes:
-              req = urllib.request.Request(
-                  fuente,
-                  headers={"User-Agent": "Mozilla/5.0"}
-              )
-              with urllib.request.urlopen(req, timeout=90) as r:
-                  texto = r.read().decode("utf-8-sig")
+              try:
+                  print("Descargando:", fuente)
+                  req = urllib.request.Request(
+                      fuente,
+                      headers={"User-Agent": "Mozilla/5.0"}
+                  )
 
-              if not texto.startswith("#EXTM3U"):
-                  raise ValueError("Lista M3U invalida: " + fuente)
+                  with urllib.request.urlopen(req, timeout=90) as r:
+                      texto = r.read().decode("utf-8-sig")
 
-              bloque = []
-              for linea in texto.splitlines():
-                  linea = linea.strip()
-                  if not linea or linea.startswith("#EXTM3U"):
-                      continue
-                  if linea.startswith("#EXTINF:"):
-                      bloque = [linea]
-                  elif bloque:
-                      bloque.append(linea)
-                      if not linea.startswith("#"):
-                          if linea not in vistos:
-                              vistos.add(linea)
-                              resultado.extend(bloque)
-                          bloque = []
+                  if not texto.startswith("#EXTM3U"):
+                      raise ValueError("Formato M3U invalido")
+
+                  bloque = []
+                  anteriores = len(vistos)
+
+                  for linea in texto.splitlines():
+                      linea = linea.strip()
+
+                      if not linea or linea.startswith("#EXTM3U"):
+                          continue
+
+                      if linea.startswith("#EXTINF:"):
+                          bloque = [linea]
+
+                      elif bloque:
+                          bloque.append(linea)
+
+                          if not linea.startswith("#"):
+                              if linea.startswith(("http://", "https://")):
+                                  if linea not in vistos:
+                                      vistos.add(linea)
+                                      resultado.extend(bloque)
+                              bloque = []
+
+                  print("OK. Nuevos canales:", len(vistos) - anteriores)
+
+              except Exception as error:
+                  print("Fuente no disponible:", fuente, error)
+                  continue
 
           if not vistos:
-              raise ValueError("No se encontraron canales")
+              raise RuntimeError("Ninguna fuente disponible")
 
           with open("public/lista.m3u", "w", encoding="utf-8") as f:
               f.write("\n".join(resultado) + "\n")
 
-          print("Canales:", len(vistos))
+          print("TOTAL DE CANALES:", len(vistos))
           PY
 
       - name: Preparar GitHub Pages
