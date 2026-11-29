@@ -5,3 +5,6 @@ https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u
 https://biskyt.github.io/legalFreeIPTVplaylist/playlist.m3u
 https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/movies.m3u
 https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/series.m3u
+https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/movies.m3u
+https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/series.m3u
+https://archivewatch.org/feeds/archivewatch.m3u
