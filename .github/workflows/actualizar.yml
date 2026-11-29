@@ -5,13 +5,21 @@ on:
   schedule:
     - cron: '0 8 * * *'
   push:
+    branches:
+      - main
     paths:
       - '.github/workflows/actualizar.yml'
+      - 'fuentes.txt'
+      - 'canales_extra.m3u'
 
 permissions:
   contents: read
   pages: write
   id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
 
 jobs:
   publicar:
@@ -20,78 +28,106 @@ jobs:
       name: github-pages
 
     steps:
-      - name: Descargar y unir listas
+      - name: Leer archivos del repositorio
+        uses: actions/checkout@v6
+
+      - name: Descargar y unir canales
         run: |
           mkdir -p public
           python3 - <<'PY'
           import urllib.request
-
-          fuentes = [
-              "https://iptv-org.github.io/iptv/countries/pe.m3u",
-              "https://iptv-org.github.io/iptv/index.category.m3u",
-              "https://iptv-org.github.io/iptv/index.m3u",
-              "https://i.mjh.nz/PlutoTV/all.m3u8"
-          ]
+          from pathlib import Path
 
           vistos = set()
           resultado = ["#EXTM3U"]
+          fuentes = Path("fuentes.txt").read_text(
+              encoding="utf-8-sig"
+          ).splitlines()
+
+          def agregar(texto):
+              if not texto.lstrip().startswith("#EXTM3U"):
+                  raise ValueError("Formato M3U invalido")
+
+              bloque = []
+              anteriores = len(vistos)
+
+              for linea in texto.splitlines():
+                  linea = linea.strip()
+
+                  if not linea:
+                      continue
+
+                  if linea.startswith("#EXTM3U"):
+                      continue
+
+                  if linea.startswith("#EXTINF:"):
+                      bloque = [linea]
+                  elif bloque:
+                      if linea.startswith("#"):
+                          bloque.append(linea)
+                      else:
+                          if linea.startswith(("http://", "https://")):
+                              if linea not in vistos:
+                                  vistos.add(linea)
+                                  resultado.extend(bloque + [linea])
+                          bloque = []
+
+              return len(vistos) - anteriores
+
+          extra = Path("canales_extra.m3u")
+
+          if extra.exists():
+              cantidad = agregar(extra.read_text(
+                  encoding="utf-8-sig"
+              ))
+              print("Canales manuales:", cantidad)
+
+          fuentes_ok = 0
 
           for fuente in fuentes:
+              fuente = fuente.strip()
+
+              if not fuente or fuente.startswith("#"):
+                  continue
+
+              if not fuente.startswith(("https://", "http://")):
+                  continue
+
               try:
                   print("Descargando:", fuente)
+
                   req = urllib.request.Request(
                       fuente,
                       headers={"User-Agent": "Mozilla/5.0"}
                   )
 
-                  with urllib.request.urlopen(req, timeout=90) as r:
+                  with urllib.request.urlopen(req, timeout=60) as r:
                       texto = r.read().decode("utf-8-sig")
 
-                  if not texto.startswith("#EXTM3U"):
-                      raise ValueError("Formato M3U invalido")
-
-                  bloque = []
-                  anteriores = len(vistos)
-
-                  for linea in texto.splitlines():
-                      linea = linea.strip()
-
-                      if not linea or linea.startswith("#EXTM3U"):
-                          continue
-
-                      if linea.startswith("#EXTINF:"):
-                          bloque = [linea]
-
-                      elif bloque:
-                          bloque.append(linea)
-
-                          if not linea.startswith("#"):
-                              if linea.startswith(("http://", "https://")):
-                                  if linea not in vistos:
-                                      vistos.add(linea)
-                                      resultado.extend(bloque)
-                              bloque = []
-
-                  print("OK. Nuevos canales:", len(vistos) - anteriores)
+                  cantidad = agregar(texto)
+                  fuentes_ok += 1
+                  print("Nuevos canales:", cantidad)
 
               except Exception as error:
                   print("Fuente no disponible:", fuente, error)
-                  continue
 
-          if not vistos:
-              raise RuntimeError("Ninguna fuente disponible")
+          if not vistos or not fuentes_ok:
+              raise RuntimeError("No se pudo actualizar la lista")
 
-          with open("public/lista.m3u", "w", encoding="utf-8") as f:
-              f.write("\n".join(resultado) + "\n")
+          Path("public/lista.m3u").write_text(
+              "\n".join(resultado) + "\n",
+              encoding="utf-8"
+          )
 
           print("TOTAL DE CANALES:", len(vistos))
+          print("FUENTES DISPONIBLES:", fuentes_ok)
           PY
 
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
 
       - name: Subir lista
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: public
 
