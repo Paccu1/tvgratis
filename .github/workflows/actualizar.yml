@@ -1,6 +1,4 @@
-
 name: Actualizar IPTV
-
 on:
   workflow_dispatch:
   schedule:
@@ -11,26 +9,30 @@ on:
       - '.github/workflows/actualizar.yml'
       - 'fuentes.txt'
       - 'canales_extra.m3u'
-
 permissions:
   contents: read
   pages: write
   id-token: write
-
 concurrency:
   group: github-pages
   cancel-in-progress: false
-
 jobs:
   publicar:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-
     steps:
       - name: Leer repositorio
         uses: actions/checkout@v6
-
+      - name: Instalar FFprobe
+        run: command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Recuperar historial de audio
+        uses: actions/cache/restore@v4
+        with:
+          path: .audio-cache
+          key: audio-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            audio-v1-
       - name: Generar listas optimizadas
         run: |
           python3 - <<'PYCODE'
@@ -38,517 +40,173 @@ jobs:
           import re
           import unicodedata
           import json
+          import subprocess, hashlib, time
+          from concurrent.futures import ThreadPoolExecutor
           from pathlib import Path
           from collections import Counter
           from urllib.parse import urlparse, unquote
 
           canales = {}
-
-          paises = set(
-              'pe mx ar cl co ec bo uy py ve es pa cr gt hn ni sv cu pr do gq'.split()
-          )
-
+          paises = set('pe mx ar cl co ec bo uy py ve es pa cr gt hn ni sv cu pr do gq'.split())
           def normalizar(s):
-              return ''.join(
-                  c for c in unicodedata.normalize('NFD', s.lower())
-                  if unicodedata.category(c) != 'Mn'
-              )
-
+              return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if unicodedata.category(c) != 'Mn')
           def atributo(s, n):
-              m = re.search(
-                  r'\b' + re.escape(n) + r'="([^"]*)"',
-                  s, re.I
-              )
+              m = re.search(r'\b'+re.escape(n)+r'="([^"]*)"', s, re.I)
               return m.group(1) if m else ''
-
-          def cambiar(s, n, v):
+          def cambiar(s,n,v):
               v = v.replace('"', "'")
-              p = r'\b' + re.escape(n) + r'="[^"]*"'
-
-              if re.search(p, s, re.I):
-                  return re.sub(
-                      p,
-                      lambda m: n + '="' + v + '"',
-                      s,
-                      count=1,
-                      flags=re.I
-                  )
-
-              return s + ' ' + n + '="' + v + '"'
-
+              p = r'\b'+re.escape(n)+r'="[^"]*"'
+              return re.sub(p, lambda m: n+'="'+v+'"', s, count=1, flags=re.I) if re.search(p,s,re.I) else s+' '+n+'="'+v+'"'
           def separar(s):
-              p = re.split(
-                  r',(?=(?:[^"]*"[^"]*")*[^"]*$)',
-                  s,
-                  maxsplit=1
-              )
-              return p[0], p[1] if len(p) > 1 else ''
-
-          pat_es = re.compile(
-              r'\b(latino|latina|latam|latinoamericano|'
-              r'latinoamericana|espanol|spanish|castellano|'
-              r'castilian|spa|esp|'
-              r'es[-_](?:419|mx|es|ar|co|pe))\b'
-          )
-
-          pat_pais = re.compile(
-              r'\b(peru|mexico|argentina|chile|colombia|'
-              r'ecuador|bolivia|uruguay|paraguay|venezuela|'
-              r'espana|spain|panama|costa rica|guatemala|'
-              r'honduras|nicaragua|el salvador|cuba|'
-              r'puerto rico|dominicana)\b'
-          )
-
-          pat_ep = re.compile(
-              r'\b(?:S(\d{1,2})[ ._-]*E(\d{1,3})|'
-              r'(\d{1,2})x(\d{1,3})|'
-              r'(?:Temporada|Season)\s*(\d+)'
-              r'\s*[-: ]*\s*'
-              r'(?:Episodio|Episode|Capitulo|Capítulo)'
-              r'\s*(\d+))\b',
-              re.I
-          )
-
-          def clasificar(info, url, fuente):
-              h, n = separar(info)
-
-              g = normalizar(
-                  atributo(h, 'group-title')
-              )
-
-              r = urlparse(url).path.lower()
-              f = urlparse(fuente).path.lower()
-
-              if f.endswith('/vod/series.m3u'):
-                  return 'SERIES'
-
-              if pat_ep.search(n):
-                  return 'SERIES'
-
-              if re.search(r'/(series|episodes)/', r):
-                  return 'SERIES'
-
-              if f.endswith('/vod/movies.m3u'):
-                  return 'PELICULAS'
-
-              if re.search(
-                  r'/(movie|movies|peliculas)/', r
-              ):
-                  return 'PELICULAS'
-
-              if re.search(
-                  r'\b(series|tv shows|episodios)\b', g
-              ) and not r.endswith(('.m3u8', '.ts')):
-                  return 'SERIES'
-
-              if r.endswith(
-                  ('.mp4', '.mkv', '.avi', '.mov', '.webm')
-              ):
-                  return 'PELICULAS'
-
-              if re.search(
-                  r'\b(vod|peliculas|movies|films)\b', g
-              ) and not r.endswith(('.m3u8', '.ts')):
-                  return 'PELICULAS'
-
+              p = re.split(r',(?=(?:[^"]*"[^"]*")*[^"]*$)',s,maxsplit=1)
+              return p[0], p[1] if len(p)>1 else ''
+          pat_es = re.compile(r'\b(latino|latina|latam|latinoamericano|espanol|spanish|castellano|castilian|spa|esp|es[-_](?:419|mx|es|ar|co|pe))\b')
+          pat_pais = re.compile(r'\b(peru|mexico|argentina|chile|colombia|ecuador|bolivia|uruguay|paraguay|venezuela|espana|spain|panama|costa rica|guatemala|honduras|nicaragua|el salvador|cuba|puerto rico|dominicana)\b')
+          pat_ep = re.compile(r'\b(?:S(\d{1,2})[ ._-]*E(\d{1,3})|(\d{1,2})x(\d{1,3})|(?:Temporada|Season)\s*(\d+)\s*[-: ]*\s*(?:Episodio|Episode|Capitulo|Capítulo)\s*(\d+))\b',re.I)
+          def clasificar(info,url,fuente):
+              h,n=separar(info); g=normalizar(atributo(h,'group-title')); r=urlparse(url).path.lower(); f=urlparse(fuente).path.lower()
+              if f.endswith('/vod/series.m3u') or pat_ep.search(n) or re.search(r'/(series|episodes)/',r) or (re.search(r'\b(series|tv shows|episodios)\b',g) and not r.endswith(('.m3u8','.ts'))): return 'SERIES'
+              if f.endswith('/vod/movies.m3u') or re.search(r'/(movie|movies|peliculas)/',r) or r.endswith(('.mp4','.mkv','.avi','.mov','.webm')): return 'PELICULAS'
+              if re.search(r'\b(vod|peliculas|movies|films)\b',g) and not r.endswith(('.m3u8','.ts')): return 'PELICULAS'
               return 'TV'
+          def evidencia(info,url,tipo,prioridad):
+              h,n=separar(info)
+              idiomas=' '.join(atributo(h,k) for k in ('tvg-language','audio-language','language','audio-lang','tvg-audio'))
+              if pat_es.search(normalizar(idiomas)) or re.search(r'\bes\b',normalizar(idiomas)): return True
+              if pat_es.search(normalizar(' '.join([atributo(h,'group-title'),atributo(h,'tvg-name'),n]))): return True
+              ruta=normalizar(unquote(urlparse(url).path))
+              if re.search(r'(?:^|[/_.-])(?:latino|latam|spanish|espanol|castellano|es-419|es-mx|es-es|spa)(?:$|[/_.-])',ruta): return True
+              if tipo!='TV': return False
+              return prioridad or bool(pat_pais.search(normalizar(info))) or bool(paises.intersection(re.split(r'[,;\s]+',normalizar(atributo(h,'tvg-country'))))) or normalizar(atributo(h,'tvg-id')).rsplit('.',1)[-1] in paises
 
-          def evidencia(info, url, tipo, prioridad):
-              h, n = separar(info)
-
-              idiomas = ' '.join(
-                  atributo(h, k)
-                  for k in (
-                      'tvg-language',
-                      'audio-language',
-                      'language',
-                      'audio-lang',
-                      'tvg-audio'
-                  )
-              )
-
-              idiomas = normalizar(idiomas)
-
-              if pat_es.search(idiomas):
-                  return True
-
-              if re.search(r'\bes\b', idiomas):
-                  return True
-
-              texto = normalizar(
-                  ' '.join([
-                      atributo(h, 'group-title'),
-                      atributo(h, 'tvg-name'),
-                      n
-                  ])
-              )
-
-              if pat_es.search(texto):
-                  return True
-
-              ruta = normalizar(
-                  unquote(urlparse(url).path)
-              )
-
-              if re.search(
-                  r'(?:^|[/_.-])'
-                  r'(?:latino|latam|spanish|espanol|'
-                  r'castellano|es-419|es-mx|es-es|spa)'
-                  r'(?:$|[/_.-])',
-                  ruta
-              ):
-                  return True
-
-              if tipo != 'TV':
-                  return False
-
-              if prioridad:
-                  return True
-
-              if pat_pais.search(normalizar(info)):
-                  return True
-
-              codigos = normalizar(
-                  atributo(h, 'tvg-country')
-              )
-
-              if paises.intersection(
-                  re.split(r'[,;\s]+', codigos)
-              ):
-                  return True
-
-              identificador = normalizar(
-                  atributo(h, 'tvg-id')
-              )
-
-              return (
-                  identificador.rsplit('.', 1)[-1]
-                  in paises
-              )
-
-          def agregar(texto, fuente='', prioridad=False):
-              if not texto.lstrip().startswith('#EXTM3U'):
-                  raise ValueError('M3U invalido')
-
-              bloque = []
-              nuevos = 0
-              entradas = 0
-
+          def agregar(texto,fuente='',prioridad=False):
+              if not texto.lstrip().startswith('#EXTM3U'): raise ValueError('M3U invalido')
+              bloque=[]; nuevos=0; entradas=0
               for linea in texto.splitlines():
-                  linea = linea.strip()
+                  linea=linea.strip()
+                  if not linea: continue
+                  if linea.startswith('#EXTINF:'): bloque=[linea]; continue
+                  if not bloque: continue
+                  if linea.startswith('#'): bloque.append(linea); continue
+                  if linea.startswith(('http://','https://')):
+                      entradas+=1
+                      tipo=clasificar(bloque[0],linea,fuente)
+                      registro={'tipo':tipo,'bloque':bloque+[linea],'prioridad':prioridad}
+                      if linea not in canales: canales[linea]=[registro]; nuevos+=1
+                      else: canales[linea].append(registro)
+                  bloque=[]
+              return nuevos,entradas
 
-                  if not linea:
-                      continue
-
-                  if linea.startswith('#EXTINF:'):
-                      bloque = [linea]
-                      continue
-
-                  if not bloque:
-                      continue
-
-                  if linea.startswith('#'):
-                      bloque.append(linea)
-                      continue
-
-                  if linea.startswith(
-                      ('http://', 'https://')
-                  ):
-                      entradas += 1
-
-                      tipo = clasificar(
-                          bloque[0], linea, fuente
-                      )
-
-                      registro = {
-                          'tipo': tipo,
-                          'bloque': bloque + [linea],
-                          'prioridad': prioridad
-                      }
-
-                      if linea not in canales:
-                          canales[linea] = [registro]
-                          nuevos += 1
-                      else:
-                          canales[linea].append(registro)
-
-                  bloque = []
-
-              return nuevos, entradas
-
-          def optimizar(info, tipo, latino):
-              h, n = separar(info)
-
-              if tipo == 'SERIES':
-
+          def optimizar(info,tipo,latino):
+              h,n=separar(info)
+              if tipo=='SERIES':
                   def convertir(m):
-                      v = [
-                          int(x)
-                          for x in m.groups()
-                          if x is not None
-                      ]
-                      return 'S%02dE%02d' % tuple(v)
+                      v=[int(x) for x in m.groups() if x is not None]; return 'S%02dE%02d'%tuple(v)
+                  n=pat_ep.sub(convertir,n).strip(); h=cambiar(h,'tvg-name',n)
+              grupo=atributo(h,'group-title') or 'TV General'
+              if tipo!='TV':
+                  grupo=('Series' if tipo=='SERIES' else 'Peliculas')+(' Latino' if latino else '')
+                  h=re.sub(r'^#EXTINF:-?\d+(?:\.\d+)?','#EXTINF:-1',h)
+              return cambiar(h,'group-title',grupo)+','+n
 
-                  n = pat_ep.sub(convertir, n).strip()
-
-                  h = cambiar(h, 'tvg-name', n)
-
-              grupo = (
-                  atributo(h, 'group-title')
-                  or 'TV General'
-              )
-
-              if tipo != 'TV':
-                  grupo = (
-                      'Series'
-                      if tipo == 'SERIES'
-                      else 'Peliculas'
-                  )
-
-                  if latino:
-                      grupo += ' Latino'
-
-                  h = re.sub(
-                      r'^#EXTINF:-?\d+(?:\.\d+)?',
-                      '#EXTINF:-1',
-                      h
-                  )
-
-              return cambiar(
-                  h, 'group-title', grupo
-              ) + ',' + n
-
-          extra = Path('canales_extra.m3u')
-
-          if extra.exists():
-              texto_extra = extra.read_text(
-                  encoding='utf-8-sig'
-              )
-
-              if texto_extra.strip():
-                  try:
-                      nuevos, entradas = agregar(
-                          texto_extra,
-                          prioridad=True
-                      )
-                      print(
-                          'Entradas manuales:', nuevos
-                      )
-                  except Exception as error:
-                      print(
-                          'Error lista manual:', error
-                      )
-
-          ok = 0
-          errores = 0
-          reporte_fuentes = []
-
-          fuentes = Path('fuentes.txt').read_text(
-              encoding='utf-8-sig'
-          ).splitlines()
-
-          for fuente in fuentes:
-              fuente = fuente.strip()
-
-              if not fuente.startswith(
-                  ('http://', 'https://')
-              ):
-                  continue
-
+          extra=Path('canales_extra.m3u')
+          if extra.exists() and extra.read_text(encoding='utf-8-sig').strip():
+              print('Entradas manuales:',agregar(extra.read_text(encoding='utf-8-sig'),prioridad=True)[0])
+          ok=0; errores=0
+          for fuente in Path('fuentes.txt').read_text(encoding='utf-8-sig').splitlines():
+              fuente=fuente.strip()
+              if not fuente.startswith(('http://','https://')): continue
               try:
-                  print('Descargando:', fuente)
+                  req=urllib.request.Request(fuente,headers={'User-Agent':'Mozilla/5.0'})
+                  with urllib.request.urlopen(req,timeout=60) as respuesta: texto=respuesta.read().decode('utf-8-sig',errors='replace')
+                  nuevos,entradas=agregar(texto,fuente,fuente.endswith('/countries/pe.m3u'))
+                  if not entradas: raise ValueError('Lista vacia')
+                  ok+=1; print('Fuente:',fuente,'Nuevas entradas:',nuevos)
+              except Exception as e: errores+=1; print('Fuente no disponible:',fuente,e)
+          if not canales or not ok: raise RuntimeError('No hay fuentes validas')
 
-                  req = urllib.request.Request(
-                      fuente,
-                      headers={
-                          'User-Agent': 'Mozilla/5.0'
-                      }
-                  )
-
-                  with urllib.request.urlopen(
-                      req, timeout=60
-                  ) as respuesta:
-                      texto = respuesta.read().decode(
-                          'utf-8-sig',
-                          errors='replace'
-                      )
-
-                  nuevos, entradas = agregar(
-                      texto,
-                      fuente,
-                      fuente.endswith(
-                          '/countries/pe.m3u'
-                      )
-                  )
-
-                  if not entradas:
-                      raise ValueError('Lista vacia')
-
-                  ok += 1
-
-                  reporte_fuentes.append({
-                      'fuente': fuente,
-                      'estado': 'OK',
-                      'entradas': entradas,
-                      'nuevas': nuevos
-                  })
-
-                  print('Nuevas entradas:', nuevos)
-
-              except Exception as error:
-                  errores += 1
-
-                  reporte_fuentes.append({
-                      'fuente': fuente,
-                      'estado': 'ERROR',
-                      'error': str(error)
-                  })
-
-                  print(
-                      'Fuente no disponible:',
-                      fuente,
-                      error
-                  )
-
-          if not canales or not ok:
-              raise RuntimeError(
-                  'No hay fuentes validas'
-              )
-
-          salida = {}
-
-          orden = {
-              'TV': 0,
-              'PELICULAS': 1,
-              'SERIES': 2
-          }
-
+          salida={}; orden={'TV':0,'PELICULAS':1,'SERIES':2}
           for url, registros in canales.items():
-
-              tipo = max(
-                  (r['tipo'] for r in registros),
-                  key=orden.get
-              )
-
-              lat = any(
-                  evidencia(
-                      r['bloque'][0],
-                      url,
-                      tipo,
-                      r['prioridad']
-                  )
-                  for r in registros
-              )
-
-              mejor = max(
-                  registros,
-                  key=lambda r: (
-                      r['tipo'] == tipo,
-                      evidencia(
-                          r['bloque'][0],
-                          url,
-                          tipo,
-                          r['prioridad']
-                      ),
-                      r['prioridad']
-                  )
-              )
-
-              b = mejor['bloque']
-
-              salida[url] = (
-                  tipo,
-                  lat,
-                  [optimizar(b[0], tipo, lat)] + b[1:]
-              )
-
+              tipo=max((r['tipo'] for r in registros),key=orden.get)
+              lat=any(evidencia(r['bloque'][0],url,tipo,r['prioridad']) for r in registros)
+              mejor=max(registros,key=lambda r:(r['tipo']==tipo,evidencia(r['bloque'][0],url,tipo,r['prioridad']),r['prioridad']))
+              b=mejor['bloque']; salida[url]=(tipo,lat,[optimizar(b[0],tipo,lat)]+b[1:])
+          # Analizar exclusivamente VOD sin idioma identificado.
+          cache_path = Path('.audio-cache/audio.json')
+          try:
+              cache = json.loads(cache_path.read_text())
+          except (OSError, ValueError):
+              cache = {}
+          now = int(time.time())
+          def clave(url):
+              return hashlib.sha256(url.encode()).hexdigest()
+          def analizar(url):
+              try:
+                  p = subprocess.run([
+                      'ffprobe', '-v', 'error', '-rw_timeout', '8000000',
+                      '-protocol_whitelist', 'http,https,tcp,tls,crypto',
+                      '-probesize', '2000000', '-analyzeduration', '3000000',
+                      '-select_streams', 'a', '-show_entries',
+                      'stream_tags=language,title', '-of', 'json', url
+                  ], capture_output=True, text=True, timeout=15)
+                  if p.returncode != 0:
+                      return 'error'
+                  streams = json.loads(p.stdout).get('streams', [])
+                  for stream in streams:
+                      tags = {k.lower(): str(v) for k,v in stream.get('tags', {}).items()}
+                      lang = normalizar(tags.get('language', ''))
+                      title = normalizar(tags.get('title', ''))
+                      if re.fullmatch(r'(?:es|spa|esp)(?:[-_][a-z0-9]+)?', lang) or pat_es.search(lang) or pat_es.search(title):
+                          return 'es'
+                  return 'sin_etiqueta_es' if streams else 'error'
+              except (OSError, ValueError, subprocess.TimeoutExpired):
+                  return 'error'
+          pendientes = [u for u,(t,l,b) in salida.items() if t != 'TV' and not l]
+          # Alternar peliculas y episodios para no dejar las series al final.
+          from itertools import zip_longest
+          pel = [u for u in pendientes if salida[u][0] == 'PELICULAS']
+          ser = [u for u in pendientes if salida[u][0] == 'SERIES']
+          pendientes = [u for par in zip_longest(pel,ser) for u in par if u]
+          def vigente(u):
+              item = cache.get(clave(u), {})
+              dias = 3 if item.get('estado') == 'error' else 30
+              return now - item.get('fecha', 0) < dias * 86400
+          lote = [u for u in pendientes if not vigente(u)][:200]
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for u, estado in zip(lote, pool.map(analizar, lote)):
+                  cache[clave(u)] = {'estado': estado, 'fecha': now}
+          recuperados = Counter()
+          for u in pendientes:
+              if vigente(u) and cache.get(clave(u), {}).get('estado') == 'es':
+                  t,l,b = salida[u]
+                  salida[u] = (t, True, [optimizar(b[0],t,True)] + b[1:])
+                  recuperados[t] += 1
+          cache_path.parent.mkdir(exist_ok=True)
+          cache_path.write_text(json.dumps(cache), encoding='utf-8')
+          reporte_audio = {'analizados_en_ejecucion': len(lote), 'recuperados_peliculas': recuperados['PELICULAS'], 'recuperados_episodios': recuperados['SERIES'], 'pendientes_sin_revision_vigente': sum(not vigente(u) for u in pendientes)}
+          print('ANALISIS AUDIO:', reporte_audio)
           Path('public').mkdir(exist_ok=True)
-
-          def guardar(nombre, filtro):
-              lineas = ['#EXTM3U']
-              c = Counter()
-
-              for tipo, lat, b in salida.values():
-                  if filtro(tipo, lat):
-                      lineas.extend(b)
-                      c[tipo] += 1
-
-              Path('public', nombre).write_text(
-                  '\n'.join(lineas) + '\n',
-                  encoding='utf-8'
-              )
-
-              return {
-                  'tv': c['TV'],
-                  'peliculas': c['PELICULAS'],
-                  'episodios_series': c['SERIES'],
-                  'total': sum(c.values())
-              }
-
-          completa = guardar(
-              'lista.m3u',
-              lambda t, l: True
-          )
-
-          latina = guardar(
-              'latino.m3u',
-              lambda t, l: l
-          )
-
-          desconocido = guardar(
-              'vod_desconocido.m3u',
-              lambda t, l: t != 'TV' and not l
-          )
-
-          estadisticas = {
-              'lista_completa': completa,
-              'lista_latina': latina,
-              'vod_sin_espanol_identificado': desconocido,
-              'fuentes_disponibles': ok,
-              'fuentes_con_error': errores,
-              'detalle_fuentes': reporte_fuentes
-          }
-
-          Path(
-              'public', 'estadisticas.json'
-          ).write_text(
-              json.dumps(
-                  estadisticas,
-                  indent=2,
-                  ensure_ascii=False
-              ),
-              encoding='utf-8'
-          )
-
-          print('================================')
-          print('LISTA COMPLETA')
-          print('TV:', completa['tv'])
-          print('PELICULAS:', completa['peliculas'])
-          print('SERIES:', completa['episodios_series'])
-          print('TOTAL:', completa['total'])
-          print('================================')
-          print('LISTA LATINA')
-          print('TV:', latina['tv'])
-          print('PELICULAS:', latina['peliculas'])
-          print('SERIES:', latina['episodios_series'])
-          print('TOTAL:', latina['total'])
-          print('================================')
-          print('VOD SIN ESPANOL IDENTIFICADO')
-          print('PELICULAS:', desconocido['peliculas'])
-          print('SERIES:', desconocido['episodios_series'])
-          print('TOTAL:', desconocido['total'])
-          print('================================')
-          print('FUENTES DISPONIBLES:', ok)
-          print('FUENTES CON ERROR:', errores)
+          def guardar(nombre,filtro):
+              lineas=['#EXTM3U']; c=Counter()
+              for tipo,lat,b in salida.values():
+                  if filtro(tipo,lat): lineas.extend(b); c[tipo]+=1
+              Path('public',nombre).write_text('\n'.join(lineas)+'\n',encoding='utf-8')
+              return dict(tv=c['TV'],peliculas=c['PELICULAS'],episodios_series=c['SERIES'],total=sum(c.values()))
+          estadisticas={'lista_completa':guardar('lista.m3u',lambda t,l:True),'lista_latina':guardar('latino.m3u',lambda t,l:l),'vod_sin_espanol_identificado':guardar('vod_desconocido.m3u',lambda t,l:t!='TV' and not l),'fuentes_disponibles':ok,'fuentes_con_error':errores}
+          estadisticas['analisis_audio'] = reporte_audio
+          Path('public','estadisticas.json').write_text(json.dumps(estadisticas,indent=2,ensure_ascii=False),encoding='utf-8')
+          print(json.dumps(estadisticas,indent=2,ensure_ascii=False))
           PYCODE
-
+      - name: Guardar historial de audio
+        uses: actions/cache/save@v4
+        with:
+          path: .audio-cache
+          key: audio-v1-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
-
       - name: Subir listas
         uses: actions/upload-pages-artifact@v4
         with:
           path: public
-
       - name: Publicar listas
         uses: actions/deploy-pages@v4
