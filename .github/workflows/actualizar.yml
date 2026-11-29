@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/actualizar.yml'
       - 'fuentes.txt'
+      - 'vod_espanol.py'
       - 'canales_extra.m3u'
 permissions:
   contents: read
@@ -33,6 +34,9 @@ jobs:
           key: audio-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             audio-v1-
+      - name: Buscar VOD abierto en español
+        run: python3 vod_espanol.py
+        continue-on-error: true
       - name: Generar listas optimizadas
         run: |
           python3 - <<'PYCODE'
@@ -125,6 +129,9 @@ jobs:
               except Exception as e: errores+=1; print('Fuente no disponible:',fuente,e)
           if not canales or not ok: raise RuntimeError('No hay fuentes validas')
 
+          archivo_vod=Path('vod_espanol.m3u')
+          if archivo_vod.exists():
+              print('VOD abierto:', agregar(archivo_vod.read_text(encoding='utf-8')))
           salida={}; orden={'TV':0,'PELICULAS':1,'SERIES':2}
           for url, registros in canales.items():
               tipo=max((r['tipo'] for r in registros),key=orden.get)
@@ -195,6 +202,8 @@ jobs:
                   if filtro(tipo,lat): lineas.extend(b); c[tipo]+=1
               Path('public',nombre).write_text('\n'.join(lineas)+'\n',encoding='utf-8')
               return dict(tv=c['TV'],peliculas=c['PELICULAS'],episodios_series=c['SERIES'],total=sum(c.values()))
+          if Path('vod_espanol_licencias.json').exists():
+              Path('public/vod_espanol_licencias.json').write_bytes(Path('vod_espanol_licencias.json').read_bytes())
           estadisticas={'lista_completa':guardar('lista.m3u',lambda t,l:True),'lista_latina':guardar('latino.m3u',lambda t,l:l),'vod_sin_espanol_identificado':guardar('vod_desconocido.m3u',lambda t,l:t!='TV' and not l),'fuentes_disponibles':ok,'fuentes_con_error':errores}
           estadisticas['analisis_audio'] = reporte_audio
           Path('public','estadisticas.json').write_text(json.dumps(estadisticas,indent=2,ensure_ascii=False),encoding='utf-8')
