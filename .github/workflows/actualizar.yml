@@ -1,0 +1,82 @@
+name: Actualizar IPTV
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 8 * * *'
+  push:
+    paths:
+      - '.github/workflows/actualizar.yml'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+
+    steps:
+      - name: Descargar y unir listas
+        run: |
+          mkdir -p public
+          python3 - <<'PY'
+          import urllib.request
+
+          fuentes = [
+              "https://iptv-org.github.io/iptv/countries/pe.m3u",
+              "https://iptv-org.github.io/iptv/index.category.m3u",
+              "https://i.mjh.nz/PlutoTV/all.m3u8"
+          ]
+
+          vistos = set()
+          resultado = ["#EXTM3U"]
+
+          for fuente in fuentes:
+              req = urllib.request.Request(
+                  fuente,
+                  headers={"User-Agent": "Mozilla/5.0"}
+              )
+              with urllib.request.urlopen(req, timeout=90) as r:
+                  texto = r.read().decode("utf-8-sig")
+
+              if not texto.startswith("#EXTM3U"):
+                  raise ValueError("Lista M3U invalida: " + fuente)
+
+              bloque = []
+              for linea in texto.splitlines():
+                  linea = linea.strip()
+                  if not linea or linea.startswith("#EXTM3U"):
+                      continue
+                  if linea.startswith("#EXTINF:"):
+                      bloque = [linea]
+                  elif bloque:
+                      bloque.append(linea)
+                      if not linea.startswith("#"):
+                          if linea not in vistos:
+                              vistos.add(linea)
+                              resultado.extend(bloque)
+                          bloque = []
+
+          if not vistos:
+              raise ValueError("No se encontraron canales")
+
+          with open("public/lista.m3u", "w", encoding="utf-8") as f:
+              f.write("\n".join(resultado) + "\n")
+
+          print("Canales:", len(vistos))
+          PY
+
+      - name: Preparar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Subir lista
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Publicar lista
+        uses: actions/deploy-pages@v4
