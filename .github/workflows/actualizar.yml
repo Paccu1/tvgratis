@@ -28,28 +28,86 @@ jobs:
       name: github-pages
 
     steps:
-      - name: Leer archivos del repositorio
+      - name: Leer repositorio
         uses: actions/checkout@v6
 
-      - name: Descargar y unir canales
+      - name: Generar lista completa y latina
         run: |
           mkdir -p public
+
           python3 - <<'PY'
           import urllib.request
+          import re
+          import unicodedata
           from pathlib import Path
 
-          vistos = set()
-          resultado = ["#EXTM3U"]
-          fuentes = Path("fuentes.txt").read_text(
-              encoding="utf-8-sig"
-          ).splitlines()
+          canales = {}
+          latino = set()
 
-          def agregar(texto):
-              if not texto.lstrip().startswith("#EXTM3U"):
-                  raise ValueError("Formato M3U invalido")
+          def normalizar(texto):
+              return ''.join(
+                  c for c in unicodedata.normalize(
+                      'NFD', texto.lower()
+                  )
+                  if unicodedata.category(c) != 'Mn'
+              )
+
+          patron = re.compile(
+              r'\b(peru|mexico|argentina|chile|'
+              r'colombia|ecuador|bolivia|uruguay|'
+              r'paraguay|venezuela|espana|spain|'
+              r'panama|costa rica|guatemala|'
+              r'honduras|nicaragua|el salvador|'
+              r'cuba|puerto rico|dominicana|'
+              r'latino|latam|latin america|'
+              r'espanol|spanish|castellano)\b'
+          )
+
+          paises = {
+              'pe','mx','ar','cl','co','ec','bo',
+              'uy','py','ve','es','pa','cr','gt',
+              'hn','ni','sv','cu','pr','do','gq'
+          }
+
+          def es_latino(info):
+              texto = normalizar(info)
+
+              if patron.search(texto):
+                  return True
+
+              idiomas = re.findall(
+                  r'tvg-language="([^"]*)"', texto
+              )
+
+              for idioma in idiomas:
+                  if re.search(r'\b(es|spa)\b', idioma):
+                      return True
+
+              codigos = re.findall(
+                  r'tvg-country="([^"]*)"', texto
+              )
+
+              for codigo in codigos:
+                  if paises.intersection(
+                      re.split(r'[,;\s]+', codigo)
+                  ):
+                      return True
+
+              ids = re.findall(
+                  r'tvg-id="([^"]*)"', texto
+              )
+
+              return any(
+                  i.rsplit('.', 1)[-1] in paises
+                  for i in ids
+              )
+
+          def agregar(texto, prioridad=False):
+              if not texto.lstrip().startswith('#EXTM3U'):
+                  raise ValueError('M3U invalido')
 
               bloque = []
-              anteriores = len(vistos)
+              nuevos = 0
 
               for linea in texto.splitlines():
                   linea = linea.strip()
@@ -57,79 +115,118 @@ jobs:
                   if not linea:
                       continue
 
-                  if linea.startswith("#EXTM3U"):
-                      continue
-
-                  if linea.startswith("#EXTINF:"):
+                  if linea.startswith('#EXTINF:'):
                       bloque = [linea]
+
                   elif bloque:
-                      if linea.startswith("#"):
+                      if linea.startswith('#'):
                           bloque.append(linea)
                       else:
-                          if linea.startswith(("http://", "https://")):
-                              if linea not in vistos:
-                                  vistos.add(linea)
-                                  resultado.extend(bloque + [linea])
+                          if linea.startswith(
+                              ('http://', 'https://')
+                          ):
+                              if linea not in canales:
+                                  canales[linea] = (
+                                      bloque + [linea]
+                                  )
+                                  nuevos += 1
+
+                              if prioridad or es_latino(
+                                  bloque[0]
+                              ):
+                                  latino.add(linea)
+
                           bloque = []
 
-              return len(vistos) - anteriores
+              return nuevos
 
-          extra = Path("canales_extra.m3u")
+          extra = Path('canales_extra.m3u')
 
           if extra.exists():
-              cantidad = agregar(extra.read_text(
-                  encoding="utf-8-sig"
-              ))
-              print("Canales manuales:", cantidad)
+              cantidad = agregar(
+                  extra.read_text(
+                      encoding='utf-8-sig'
+                  ),
+                  prioridad=True
+              )
+              print('Canales manuales:', cantidad)
+
+          fuentes = Path('fuentes.txt').read_text(
+              encoding='utf-8-sig'
+          ).splitlines()
 
           fuentes_ok = 0
 
           for fuente in fuentes:
               fuente = fuente.strip()
 
-              if not fuente or fuente.startswith("#"):
-                  continue
-
-              if not fuente.startswith(("https://", "http://")):
+              if not fuente.startswith(
+                  ('http://', 'https://')
+              ):
                   continue
 
               try:
-                  print("Descargando:", fuente)
+                  print('Descargando:', fuente)
 
                   req = urllib.request.Request(
                       fuente,
-                      headers={"User-Agent": "Mozilla/5.0"}
+                      headers={
+                          'User-Agent': 'Mozilla/5.0'
+                      }
                   )
 
-                  with urllib.request.urlopen(req, timeout=60) as r:
-                      texto = r.read().decode("utf-8-sig")
+                  with urllib.request.urlopen(
+                      req, timeout=60
+                  ) as respuesta:
+                      texto = respuesta.read().decode(
+                          'utf-8-sig'
+                      )
 
-                  cantidad = agregar(texto)
+                  cantidad = agregar(
+                      texto,
+                      prioridad=fuente.endswith(
+                          '/countries/pe.m3u'
+                      )
+                  )
+
                   fuentes_ok += 1
-                  print("Nuevos canales:", cantidad)
+                  print('Nuevas entradas:', cantidad)
 
               except Exception as error:
-                  print("Fuente no disponible:", fuente, error)
+                  print('Fuente no disponible:', error)
 
-          if not vistos or not fuentes_ok:
-              raise RuntimeError("No se pudo actualizar la lista")
+          if not canales or not fuentes_ok:
+              raise RuntimeError('No hay fuentes validas')
 
-          Path("public/lista.m3u").write_text(
-              "\n".join(resultado) + "\n",
-              encoding="utf-8"
-          )
+          def guardar(nombre, seleccion):
+              resultado = ['#EXTM3U']
 
-          print("TOTAL DE CANALES:", len(vistos))
-          print("FUENTES DISPONIBLES:", fuentes_ok)
+              for url, bloque in canales.items():
+                  if seleccion is None or url in seleccion:
+                      resultado.extend(bloque)
+
+              Path('public', nombre).write_text(
+                  '\n'.join(resultado) + '\n',
+                  encoding='utf-8'
+              )
+
+          guardar('lista.m3u', None)
+          guardar('latino.m3u', latino)
+
+          print('==========================')
+          print('TOTAL LISTA COMPLETA:', len(canales))
+          print('TOTAL LISTA LATINA:', len(latino))
+          print('FUENTES DISPONIBLES:', fuentes_ok)
+          print('==========================')
           PY
 
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Subir lista
+      - name: Subir ambas listas
         uses: actions/upload-pages-artifact@v4
         with:
           path: public
 
-      - name: Publicar lista
+      - name: Publicar ambas listas
         uses: actions/deploy-pages@v4
