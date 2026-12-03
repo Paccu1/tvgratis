@@ -1,0 +1,7002 @@
+[
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "007: Operación Skyfall",
+    "original": "Skyfall",
+    "anio": 2012
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "007: Sin tiempo para morir",
+    "original": "No Time to Die",
+    "anio": 2021
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Arma mortal",
+    "original": "Lethal Weapon",
+    "anio": 1987
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Arma mortal 2",
+    "original": "Lethal Weapon 2",
+    "anio": 1989
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Bourne: El ultimátum",
+    "original": "The Bourne Ultimatum",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Búsqueda implacable",
+    "original": "Taken",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Casino Royale",
+    "original": "Casino Royale",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Contracara",
+    "original": "Face/Off",
+    "anio": 1997
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Duro de matar",
+    "original": "Die Hard",
+    "anio": 1988
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Duro de matar 2",
+    "original": "Die Hard 2",
+    "anio": 1990
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Duro de matar: La venganza",
+    "original": "Die Hard with a Vengeance",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "El contador",
+    "original": "The Accountant",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "El contador 2",
+    "original": "The Accountant 2",
+    "anio": 2025
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "El fugitivo",
+    "original": "The Fugitive",
+    "anio": 1993
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "El justiciero",
+    "original": "The Equalizer",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "El justiciero 2",
+    "original": "The Equalizer 2",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "El justiciero 3",
+    "original": "The Equalizer 3",
+    "anio": 2023
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "El profesional",
+    "original": "Léon: The Professional",
+    "anio": 1994
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "El transportador",
+    "original": "The Transporter",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Fuego contra fuego",
+    "original": "Heat",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Identidad desconocida",
+    "original": "The Bourne Identity",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "John Wick",
+    "original": "John Wick",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "John Wick 2: Un nuevo día para matar",
+    "original": "John Wick: Chapter 2",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "John Wick 3: Parabellum",
+    "original": "John Wick: Chapter 3 – Parabellum",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "John Wick 4",
+    "original": "John Wick: Chapter 4",
+    "anio": 2023
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "La roca",
+    "original": "The Rock",
+    "anio": 1996
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "La supremacía Bourne",
+    "original": "The Bourne Supremacy",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Misión imposible",
+    "original": "Mission: Impossible",
+    "anio": 1996
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Misión imposible 2",
+    "original": "Mission: Impossible 2",
+    "anio": 2000
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Misión imposible 3",
+    "original": "Mission: Impossible III",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Misión imposible: Nación secreta",
+    "original": "Mission: Impossible – Rogue Nation",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Misión imposible: Protocolo fantasma",
+    "original": "Mission: Impossible – Ghost Protocol",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Misión imposible: Repercusión",
+    "original": "Mission: Impossible – Fallout",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Misión imposible: Sentencia final",
+    "original": "Mission: Impossible – The Final Reckoning",
+    "anio": 2025
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Misión imposible: Sentencia mortal",
+    "original": "Mission: Impossible – Dead Reckoning Part One",
+    "anio": 2023
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Máxima velocidad",
+    "original": "Speed",
+    "anio": 1994
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Punto de quiebre",
+    "original": "Point Break",
+    "anio": 1991
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Rescate",
+    "original": "Extraction",
+    "anio": 2020
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Rescate 2",
+    "original": "Extraction 2",
+    "anio": 2023
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Rápido y furioso",
+    "original": "The Fast and the Furious",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Rápidos y furiosos 5in control",
+    "original": "Fast Five",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Rápidos y furiosos 7",
+    "original": "Furious 7",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Top Gun: Maverick",
+    "original": "Top Gun: Maverick",
+    "anio": 2022
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Top Gun: Pasión y gloria",
+    "original": "Top Gun",
+    "anio": 1986
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Acción",
+    "latino": "Tren bala",
+    "original": "Bullet Train",
+    "anio": 2022
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Aladdín",
+    "original": "Aladdin",
+    "anio": 1992
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Bichos: Una aventura en miniatura",
+    "original": "A Bug's Life",
+    "anio": 1998
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Buscando a Dory",
+    "original": "Finding Dory",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Buscando a Nemo",
+    "original": "Finding Nemo",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Cars",
+    "original": "Cars",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Coco",
+    "original": "Coco",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Cómo entrenar a tu dragón",
+    "original": "How to Train Your Dragon",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Cómo entrenar a tu dragón 2",
+    "original": "How to Train Your Dragon 2",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Cómo entrenar a tu dragón 3",
+    "original": "How to Train Your Dragon: The Hidden World",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "El gato con botas: El último deseo",
+    "original": "Puss in Boots: The Last Wish",
+    "anio": 2022
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "El rey león",
+    "original": "The Lion King",
+    "anio": 1994
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Encanto",
+    "original": "Encanto",
+    "anio": 2021
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Enredados",
+    "original": "Tangled",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Frozen 2",
+    "original": "Frozen II",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Frozen: Una aventura congelada",
+    "original": "Frozen",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Grandes héroes",
+    "original": "Big Hero 6",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Intensa-Mente",
+    "original": "Inside Out",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Intensa-Mente 2",
+    "original": "Inside Out 2",
+    "anio": 2024
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Kung Fu Panda",
+    "original": "Kung Fu Panda",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Kung Fu Panda 2",
+    "original": "Kung Fu Panda 2",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "La bella y la bestia",
+    "original": "Beauty and the Beast",
+    "anio": 1991
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "La sirenita",
+    "original": "The Little Mermaid",
+    "anio": 1989
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Lilo y Stitch",
+    "original": "Lilo & Stitch",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Los increíbles",
+    "original": "The Incredibles",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Los increíbles 2",
+    "original": "Incredibles 2",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Luca",
+    "original": "Luca",
+    "anio": 2021
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Moana 2",
+    "original": "Moana 2",
+    "anio": 2024
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Moana: Un mar de aventuras",
+    "original": "Moana",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Monsters, Inc.",
+    "original": "Monsters, Inc.",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Mulán",
+    "original": "Mulan",
+    "anio": 1998
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Ratatouille",
+    "original": "Ratatouille",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Red",
+    "original": "Turning Red",
+    "anio": 2022
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Shrek",
+    "original": "Shrek",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Shrek 2",
+    "original": "Shrek 2",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Soul",
+    "original": "Soul",
+    "anio": 2020
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Tarzán",
+    "original": "Tarzan",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Toy Story",
+    "original": "Toy Story",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Toy Story 2",
+    "original": "Toy Story 2",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Toy Story 3",
+    "original": "Toy Story 3",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Toy Story 4",
+    "original": "Toy Story 4",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Up: Una aventura de altura",
+    "original": "Up",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Valiente",
+    "original": "Brave",
+    "anio": 2012
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "WALL-E",
+    "original": "WALL-E",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Zootopia",
+    "original": "Zootopia",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Animación y familiar",
+    "latino": "Zootopia 2",
+    "original": "Zootopia 2",
+    "anio": 2025
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "El hobbit: La batalla de los cinco ejércitos",
+    "original": "The Hobbit: The Battle of the Five Armies",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "El imperio contraataca",
+    "original": "The Empire Strikes Back",
+    "anio": 1980
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "El joven manos de tijera",
+    "original": "Edward Scissorhands",
+    "anio": 1990
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "El laberinto del fauno",
+    "original": "El laberinto del fauno",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "El ladrón de Bagdad",
+    "original": "The Thief of Bagdad",
+    "anio": 1940
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "El mundo perdido: Jurassic Park",
+    "original": "The Lost World: Jurassic Park",
+    "anio": 1997
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "El regreso del Jedi",
+    "original": "Return of the Jedi",
+    "anio": 1983
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "El señor de los anillos: El retorno del rey",
+    "original": "The Lord of the Rings: The Return of the King",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "El señor de los anillos: La comunidad del anillo",
+    "original": "The Lord of the Rings: The Fellowship of the Ring",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "El señor de los anillos: Las dos torres",
+    "original": "The Lord of the Rings: The Two Towers",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Harry Potter y el cáliz de fuego",
+    "original": "Harry Potter and the Goblet of Fire",
+    "anio": 2005
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Harry Potter y el misterio del príncipe",
+    "original": "Harry Potter and the Half-Blood Prince",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Harry Potter y el prisionero de Azkaban",
+    "original": "Harry Potter and the Prisoner of Azkaban",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Harry Potter y la cámara secreta",
+    "original": "Harry Potter and the Chamber of Secrets",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Harry Potter y la Orden del Fénix",
+    "original": "Harry Potter and the Order of the Phoenix",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Harry Potter y la piedra filosofal",
+    "original": "Harry Potter and the Sorcerer's Stone",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Harry Potter y las reliquias de la muerte: Parte 1",
+    "original": "Harry Potter and the Deathly Hallows: Part 1",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Harry Potter y las reliquias de la muerte: Parte 2",
+    "original": "Harry Potter and the Deathly Hallows: Part 2",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Indiana Jones y el dial del destino",
+    "original": "Indiana Jones and the Dial of Destiny",
+    "anio": 2023
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Indiana Jones y el reino de la calavera de cristal",
+    "original": "Indiana Jones and the Kingdom of the Crystal Skull",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Indiana Jones y el templo de la perdición",
+    "original": "Indiana Jones and the Temple of Doom",
+    "anio": 1984
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Indiana Jones y la última cruzada",
+    "original": "Indiana Jones and the Last Crusade",
+    "anio": 1989
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Jumanji",
+    "original": "Jumanji",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Jumanji: En la selva",
+    "original": "Jumanji: Welcome to the Jungle",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Jurassic Park",
+    "original": "Jurassic Park",
+    "anio": 1993
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Jurassic World: Mundo jurásico",
+    "original": "Jurassic World",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Jurassic World: Renace",
+    "original": "Jurassic World Rebirth",
+    "anio": 2025
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "King Kong",
+    "original": "King Kong",
+    "anio": 2005
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "La guerra de las galaxias",
+    "original": "Star Wars",
+    "anio": 1977
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "La momia",
+    "original": "The Mummy",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "La momia regresa",
+    "original": "The Mummy Returns",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "La princesa prometida",
+    "original": "The Princess Bride",
+    "anio": 1987
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "La vida de Pi",
+    "original": "Life of Pi",
+    "anio": 2012
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Las crónicas de Narnia: El león, la bruja y el ropero",
+    "original": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+    "anio": 2005
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Los cazadores del arca perdida",
+    "original": "Raiders of the Lost Ark",
+    "anio": 1981
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Los siete samuráis",
+    "original": "Shichinin no samurai",
+    "anio": 1954
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Náufrago",
+    "original": "Cast Away",
+    "anio": 2000
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Piratas del Caribe: El cofre de la muerte",
+    "original": "Pirates of the Caribbean: Dead Man's Chest",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Piratas del Caribe: En el fin del mundo",
+    "original": "Pirates of the Caribbean: At World's End",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Piratas del Caribe: La maldición del Perla Negra",
+    "original": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Rogue One: Una historia de Star Wars",
+    "original": "Rogue One: A Star Wars Story",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Star Wars: El despertar de la fuerza",
+    "original": "Star Wars: The Force Awakens",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Star Wars: Episodio I – La amenaza fantasma",
+    "original": "Star Wars: Episode I – The Phantom Menace",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Star Wars: Episodio II – El ataque de los clones",
+    "original": "Star Wars: Episode II – Attack of the Clones",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Aventura y fantasía",
+    "latino": "Star Wars: Episodio III – La venganza de los Sith",
+    "original": "Star Wars: Episode III – Revenge of the Sith",
+    "anio": 2005
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "2001: Odisea del espacio",
+    "original": "2001: A Space Odyssey",
+    "anio": 1968
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Al filo del mañana",
+    "original": "Edge of Tomorrow",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Alien: El octavo pasajero",
+    "original": "Alien",
+    "anio": 1979
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Alien: Romulus",
+    "original": "Alien: Romulus",
+    "anio": 2024
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Aliens: El regreso",
+    "original": "Aliens",
+    "anio": 1986
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Avatar",
+    "original": "Avatar",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Avatar: El camino del agua",
+    "original": "Avatar: The Way of Water",
+    "anio": 2022
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Avatar: Fuego y cenizas",
+    "original": "Avatar: Fire and Ash",
+    "anio": 2025
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Blade Runner",
+    "original": "Blade Runner",
+    "anio": 1982
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Blade Runner 2049",
+    "original": "Blade Runner 2049",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Depredador",
+    "original": "Predator",
+    "anio": 1987
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Duna",
+    "original": "Dune",
+    "anio": 2021
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Duna: Parte dos",
+    "original": "Dune: Part Two",
+    "anio": 2024
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "E.T., el extraterrestre",
+    "original": "E.T. the Extra-Terrestrial",
+    "anio": 1982
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "El origen",
+    "original": "Inception",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "El planeta de los simios",
+    "original": "Planet of the Apes",
+    "anio": 1968
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "El planeta de los simios: (R)evolución",
+    "original": "Rise of the Planet of the Apes",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "El planeta de los simios: Confrontación",
+    "original": "Dawn of the Planet of the Apes",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "El planeta de los simios: La guerra",
+    "original": "War for the Planet of the Apes",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "El planeta de los simios: Nuevo reino",
+    "original": "Kingdom of the Planet of the Apes",
+    "anio": 2024
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "El quinto elemento",
+    "original": "Le Cinquième Élément",
+    "anio": 1997
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Ella",
+    "original": "Her",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Encuentros cercanos del tercer tipo",
+    "original": "Close Encounters of the Third Kind",
+    "anio": 1977
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Ex Machina",
+    "original": "Ex Machina",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Furiosa: De la saga Mad Max",
+    "original": "Furiosa: A Mad Max Saga",
+    "anio": 2024
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Gravedad",
+    "original": "Gravity",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Inteligencia artificial",
+    "original": "A.I. Artificial Intelligence",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Interestelar",
+    "original": "Interstellar",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "La llegada",
+    "original": "Arrival",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Mad Max",
+    "original": "Mad Max",
+    "anio": 1979
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Mad Max 2: El guerrero de la carretera",
+    "original": "Mad Max 2",
+    "anio": 1981
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Mad Max: Furia en el camino",
+    "original": "Mad Max: Fury Road",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Matrix",
+    "original": "The Matrix",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Matrix recargado",
+    "original": "The Matrix Reloaded",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Matrix revoluciones",
+    "original": "The Matrix Revolutions",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Mickey 17",
+    "original": "Mickey 17",
+    "anio": 2025
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Minority Report: Sentencia previa",
+    "original": "Minority Report",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Misión rescate",
+    "original": "The Martian",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Ready Player One: Comienza el juego",
+    "original": "Ready Player One",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Sector 9",
+    "original": "District 9",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Terminator",
+    "original": "The Terminator",
+    "anio": 1984
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Terminator 2: El juicio final",
+    "original": "Terminator 2: Judgment Day",
+    "anio": 1991
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Volver al futuro",
+    "original": "Back to the Future",
+    "anio": 1985
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Volver al futuro II",
+    "original": "Back to the Future Part II",
+    "anio": 1989
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Ciencia ficción",
+    "latino": "Volver al futuro III",
+    "original": "Back to the Future Part III",
+    "anio": 1990
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Ace Ventura: Detective de mascotas",
+    "original": "Ace Ventura: Pet Detective",
+    "anio": 1994
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Ace Ventura: Un loco en África",
+    "original": "Ace Ventura: When Nature Calls",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Amigos intocables",
+    "original": "Intouchables",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Billy Madison",
+    "original": "Billy Madison",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Borat",
+    "original": "Borat",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Chicas pesadas",
+    "original": "Mean Girls",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Click: Perdiendo el control",
+    "original": "Click",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Damas en guerra",
+    "original": "Bridesmaids",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "El diablo viste a la moda",
+    "original": "The Devil Wears Prada",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "El dictador",
+    "original": "The Dictator",
+    "anio": 2012
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "El gran hotel Budapest",
+    "original": "The Grand Budapest Hotel",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Escuela de rock",
+    "original": "School of Rock",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Happy Gilmore",
+    "original": "Happy Gilmore",
+    "anio": 1996
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "La familia de mi novia",
+    "original": "Meet the Parents",
+    "anio": 2000
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "La máscara",
+    "original": "The Mask",
+    "anio": 1994
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Legalmente rubia",
+    "original": "Legally Blonde",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Ligeramente embarazada",
+    "original": "Knocked Up",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Los cazafantasmas",
+    "original": "Ghostbusters",
+    "anio": 1984
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Los Fockers: La familia de mi esposo",
+    "original": "Meet the Fockers",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Los locos Addams",
+    "original": "The Addams Family",
+    "anio": 1991
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Los locos Addams II",
+    "original": "Addams Family Values",
+    "anio": 1993
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Mentiroso, mentiroso",
+    "original": "Liar Liar",
+    "anio": 1997
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Mi pobre angelito",
+    "original": "Home Alone",
+    "anio": 1990
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Mi pobre angelito 2: Perdido en Nueva York",
+    "original": "Home Alone 2: Lost in New York",
+    "anio": 1992
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "No se aceptan devoluciones",
+    "original": "No se aceptan devoluciones",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "No te metas con Zohan",
+    "original": "You Don't Mess with the Zohan",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Papá por siempre",
+    "original": "Mrs. Doubtfire",
+    "anio": 1993
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Pequeña Miss Sunshine",
+    "original": "Little Miss Sunshine",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Son como niños",
+    "original": "Grown Ups",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Supercool",
+    "original": "Superbad",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Todopoderoso",
+    "original": "Bruce Almighty",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Un papá genial",
+    "original": "Big Daddy",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Una esposa de mentira",
+    "original": "Just Go with It",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Una Eva y dos Adanes",
+    "original": "Some Like It Hot",
+    "anio": 1959
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Una guerra de película",
+    "original": "Tropic Thunder",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Una noche en el museo",
+    "original": "Night at the Museum",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Una pareja de idiotas",
+    "original": "Dumb and Dumber",
+    "anio": 1994
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Virgen a los 40",
+    "original": "The 40-Year-Old Virgin",
+    "anio": 2005
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "Zoolander",
+    "original": "Zoolander",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "¡Sí, señor!",
+    "original": "Yes Man",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "¿Qué pasó ayer?",
+    "original": "The Hangover",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "¿Qué pasó ayer? Parte II",
+    "original": "The Hangover Part II",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "¿Y dónde está el piloto?",
+    "original": "Airplane!",
+    "anio": 1980
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "¿Y dónde está el policía?",
+    "original": "The Naked Gun: From the Files of Police Squad!",
+    "anio": 1988
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Comedia",
+    "latino": "¿Y dónde están las rubias?",
+    "original": "White Chicks",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Amores perros",
+    "original": "Amores perros",
+    "anio": 2000
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Babel",
+    "original": "Babel",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Belleza americana",
+    "original": "American Beauty",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Camino a la gloria",
+    "original": "Glory Road",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Cinema Paradiso",
+    "original": "Nuovo Cinema Paradiso",
+    "anio": 1988
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Contra lo imposible",
+    "original": "Ford v Ferrari",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Creed II: Defendiendo el legado",
+    "original": "Creed II",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Creed III",
+    "original": "Creed III",
+    "anio": 2023
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Creed: Corazón de campeón",
+    "original": "Creed",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Diarios de motocicleta",
+    "original": "Diarios de motocicleta",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Doce hombres en pugna",
+    "original": "12 Angry Men",
+    "anio": 1957
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Duelo de titanes",
+    "original": "Remember the Titans",
+    "anio": 2000
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "El cisne negro",
+    "original": "Black Swan",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "El ciudadano Kane",
+    "original": "Citizen Kane",
+    "anio": 1941
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "El club de los desahuciados",
+    "original": "Dallas Buyers Club",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "El discurso del rey",
+    "original": "The King's Speech",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "El hombre elefante",
+    "original": "The Elephant Man",
+    "anio": 1980
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "El juego de la fortuna",
+    "original": "Moneyball",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "El luchador",
+    "original": "The Wrestler",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "El niño con el pijama de rayas",
+    "original": "The Boy in the Striped Pyjamas",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "El padre",
+    "original": "The Father",
+    "anio": 2020
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "En busca de la felicidad",
+    "original": "The Pursuit of Happyness",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Extraordinario",
+    "original": "Wonder",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Forrest Gump",
+    "original": "Forrest Gump",
+    "anio": 1994
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Golpes del destino",
+    "original": "Million Dollar Baby",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Invictus",
+    "original": "Invictus",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "La ballena",
+    "original": "The Whale",
+    "anio": 2022
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "La sociedad de los poetas muertos",
+    "original": "Dead Poets Society",
+    "anio": 1989
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "La vida es bella",
+    "original": "La vita è bella",
+    "anio": 1997
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Luces de la ciudad",
+    "original": "City Lights",
+    "anio": 1931
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Luz de luna",
+    "original": "Moonlight",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Manchester junto al mar",
+    "original": "Manchester by the Sea",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Marley y yo",
+    "original": "Marley & Me",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Mente indomable",
+    "original": "Good Will Hunting",
+    "anio": 1997
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Milagros inesperados",
+    "original": "The Green Mile",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Nomadland",
+    "original": "Nomadland",
+    "anio": 2020
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Perfume de mujer",
+    "original": "Scent of a Woman",
+    "anio": 1992
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Rain Man: Cuando los hermanos se encuentran",
+    "original": "Rain Man",
+    "anio": 1988
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Red social",
+    "original": "The Social Network",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Rocky",
+    "original": "Rocky",
+    "anio": 1976
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Roma",
+    "original": "Roma",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Rush: Pasión y gloria",
+    "original": "Rush",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Siempre a tu lado",
+    "original": "Hachi: A Dog's Tale",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Sueños de libertad",
+    "original": "The Shawshank Redemption",
+    "anio": 1994
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Un sueño posible",
+    "original": "The Blind Side",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Una mente brillante",
+    "original": "A Beautiful Mind",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Una mujer fantástica",
+    "original": "Una mujer fantástica",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Whiplash: Música y obsesión",
+    "original": "Whiplash",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Y tu mamá también",
+    "original": "Y tu mamá también",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Drama",
+    "latino": "Yo soy Sam",
+    "original": "I Am Sam",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "12 años de esclavitud",
+    "original": "12 Years a Slave",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "1917",
+    "original": "1917",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "300",
+    "original": "300",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Amadeus",
+    "original": "Amadeus",
+    "anio": 1984
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Apocalipsis ahora",
+    "original": "Apocalypse Now",
+    "anio": 1979
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Apocalypto",
+    "original": "Apocalypto",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Bastardos sin gloria",
+    "original": "Inglourious Basterds",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Ben-Hur",
+    "original": "Ben-Hur",
+    "anio": 1959
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Cartas desde Iwo Jima",
+    "original": "Letters from Iwo Jima",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Corazones de hierro",
+    "original": "Fury",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Corazón valiente",
+    "original": "Braveheart",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Cruzada",
+    "original": "Kingdom of Heaven",
+    "anio": 2005
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Código Enigma",
+    "original": "The Imitation Game",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Doctor Zhivago",
+    "original": "Doctor Zhivago",
+    "anio": 1965
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Dunkerque",
+    "original": "Dunkirk",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "El bueno, el malo y el feo",
+    "original": "Il buono, il brutto, il cattivo",
+    "anio": 1966
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "El francotirador",
+    "original": "The Deer Hunter",
+    "anio": 1978
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "El pianista",
+    "original": "The Pianist",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "El último emperador",
+    "original": "The Last Emperor",
+    "anio": 1987
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "El último samurái",
+    "original": "The Last Samurai",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Espartaco",
+    "original": "Spartacus",
+    "anio": 1960
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Francotirador",
+    "original": "American Sniper",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Gladiador",
+    "original": "Gladiator",
+    "anio": 2000
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Gladiador II",
+    "original": "Gladiator II",
+    "anio": 2024
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Hasta el último hombre",
+    "original": "Hacksaw Ridge",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "La caída del halcón negro",
+    "original": "Black Hawk Down",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "La conquista del honor",
+    "original": "Flags of Our Fathers",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "La delgada línea roja",
+    "original": "The Thin Red Line",
+    "anio": 1998
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "La lista de Schindler",
+    "original": "Schindler's List",
+    "anio": 1993
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "La teoría del todo",
+    "original": "The Theory of Everything",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Lawrence de Arabia",
+    "original": "Lawrence of Arabia",
+    "anio": 1962
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Lincoln",
+    "original": "Lincoln",
+    "anio": 2012
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Los diez mandamientos",
+    "original": "The Ten Commandments",
+    "anio": 1956
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Nacido para matar",
+    "original": "Full Metal Jacket",
+    "anio": 1987
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Oppenheimer",
+    "original": "Oppenheimer",
+    "anio": 2023
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Pearl Harbor",
+    "original": "Pearl Harbor",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Pelotón",
+    "original": "Platoon",
+    "anio": 1986
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Por un puñado de dólares",
+    "original": "Per un pugno di dollari",
+    "anio": 1964
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Por unos dólares más",
+    "original": "Per qualche dollaro in più",
+    "anio": 1965
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Rescatando al soldado Ryan",
+    "original": "Saving Private Ryan",
+    "anio": 1998
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Sin novedad en el frente",
+    "original": "Im Westen nichts Neues",
+    "anio": 2022
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Talentos ocultos",
+    "original": "Hidden Figures",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Troya",
+    "original": "Troy",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Zona de miedo",
+    "original": "The Hurt Locker",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Histórico, bélico y western",
+    "latino": "Érase una vez en el Oeste",
+    "original": "C'era una volta il West",
+    "anio": 1968
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "500 días con ella",
+    "original": "(500) Days of Summer",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "A dos metros de ti",
+    "original": "Five Feet Apart",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Amor sin barreras",
+    "original": "West Side Story",
+    "anio": 1961
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Antes de la medianoche",
+    "original": "Before Midnight",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Antes del amanecer",
+    "original": "Before Sunrise",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Antes del atardecer",
+    "original": "Before Sunset",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Baile caliente",
+    "original": "Dirty Dancing",
+    "anio": 1987
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Bajo la misma estrella",
+    "original": "The Fault in Our Stars",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Cantando bajo la lluvia",
+    "original": "Singin' in the Rain",
+    "anio": 1952
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Chicago",
+    "original": "Chicago",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Como si fuera la primera vez",
+    "original": "50 First Dates",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Cuando Harry conoció a Sally",
+    "original": "When Harry Met Sally...",
+    "anio": 1989
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Cuestión de tiempo",
+    "original": "About Time",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Cómo perder a un hombre en 10 días",
+    "original": "How to Lose a Guy in 10 Days",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Diario de una pasión",
+    "original": "The Notebook",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "El descanso",
+    "original": "The Holiday",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "El paciente inglés",
+    "original": "The English Patient",
+    "anio": 1996
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Eterno resplandor de una mente sin recuerdos",
+    "original": "Eternal Sunshine of the Spotless Mind",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Expiación, deseo y pecado",
+    "original": "Atonement",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Flashdance",
+    "original": "Flashdance",
+    "anio": 1983
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Footloose",
+    "original": "Footloose",
+    "anio": 1984
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Ghost: La sombra del amor",
+    "original": "Ghost",
+    "anio": 1990
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "La La Land: Una historia de amor",
+    "original": "La La Land",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "La novicia rebelde",
+    "original": "The Sound of Music",
+    "anio": 1965
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "La propuesta",
+    "original": "The Proposal",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Llámame por tu nombre",
+    "original": "Call Me by Your Name",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Loco y estúpido amor",
+    "original": "Crazy, Stupid, Love",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Los puentes de Madison",
+    "original": "The Bridges of Madison County",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Mamma Mia!",
+    "original": "Mamma Mia!",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Moulin Rouge: Amor en rojo",
+    "original": "Moulin Rouge!",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Mujer bonita",
+    "original": "Pretty Woman",
+    "anio": 1990
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Nace una estrella",
+    "original": "A Star Is Born",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Orgullo y prejuicio",
+    "original": "Pride & Prejudice",
+    "anio": 2005
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Posdata: Te amo",
+    "original": "P.S. I Love You",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Realmente amor",
+    "original": "Love Actually",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Secreto en la montaña",
+    "original": "Brokeback Mountain",
+    "anio": 2005
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Sensatez y sentimientos",
+    "original": "Sense and Sensibility",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Sintonía de amor",
+    "original": "Sleepless in Seattle",
+    "anio": 1993
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Tienes un e-mail",
+    "original": "You've Got Mail",
+    "anio": 1998
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Titanic",
+    "original": "Titanic",
+    "anio": 1997
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Un amor para recordar",
+    "original": "A Walk to Remember",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Un lugar llamado Notting Hill",
+    "original": "Notting Hill",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Vaselina",
+    "original": "Grease",
+    "anio": 1978
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Vidas pasadas",
+    "original": "Past Lives",
+    "anio": 2023
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Romance y musical",
+    "latino": "Yo antes de ti",
+    "original": "Me Before You",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Aquaman",
+    "original": "Aquaman",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Avengers: Endgame",
+    "original": "Avengers: Endgame",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Avengers: Era de Ultrón",
+    "original": "Avengers: Age of Ultron",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Avengers: Infinity War",
+    "original": "Avengers: Infinity War",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Batman",
+    "original": "Batman",
+    "anio": 1989
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Batman",
+    "original": "The Batman",
+    "anio": 2022
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Batman inicia",
+    "original": "Batman Begins",
+    "anio": 2005
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Batman regresa",
+    "original": "Batman Returns",
+    "anio": 1992
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Batman vs Superman: El origen de la justicia",
+    "original": "Batman v Superman: Dawn of Justice",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Batman: El caballero de la noche",
+    "original": "The Dark Knight",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Batman: El caballero de la noche asciende",
+    "original": "The Dark Knight Rises",
+    "anio": 2012
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Capitán América y el Soldado del Invierno",
+    "original": "Captain America: The Winter Soldier",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Capitán América: Civil War",
+    "original": "Captain America: Civil War",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Capitán América: El primer vengador",
+    "original": "Captain America: The First Avenger",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Doctor Strange: Hechicero supremo",
+    "original": "Doctor Strange",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "El escuadrón suicida",
+    "original": "The Suicide Squad",
+    "anio": 2021
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "El Hombre Araña",
+    "original": "Spider-Man",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "El Hombre Araña 2",
+    "original": "Spider-Man 2",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "El Hombre Araña 3",
+    "original": "Spider-Man 3",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "El hombre de acero",
+    "original": "Man of Steel",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "El sorprendente Hombre Araña",
+    "original": "The Amazing Spider-Man",
+    "anio": 2012
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "El sorprendente Hombre Araña 2: La amenaza de Electro",
+    "original": "The Amazing Spider-Man 2",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Guardianes de la galaxia",
+    "original": "Guardians of the Galaxy",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Guardianes de la galaxia Vol. 2",
+    "original": "Guardians of the Galaxy Vol. 2",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Guardianes de la galaxia Vol. 3",
+    "original": "Guardians of the Galaxy Vol. 3",
+    "anio": 2023
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Iron Man 2",
+    "original": "Iron Man 2",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Iron Man 3",
+    "original": "Iron Man 3",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Iron Man: El hombre de hierro",
+    "original": "Iron Man",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "La Liga de la Justicia de Zack Snyder",
+    "original": "Zack Snyder's Justice League",
+    "anio": 2021
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "La Mujer Maravilla",
+    "original": "Wonder Woman",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Los Vengadores",
+    "original": "The Avengers",
+    "anio": 2012
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Pantera Negra",
+    "original": "Black Panther",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Spider-Man: A través del Spider-Verso",
+    "original": "Spider-Man: Across the Spider-Verse",
+    "anio": 2023
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Spider-Man: De regreso a casa",
+    "original": "Spider-Man: Homecoming",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Spider-Man: Lejos de casa",
+    "original": "Spider-Man: Far From Home",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Spider-Man: Sin camino a casa",
+    "original": "Spider-Man: No Way Home",
+    "anio": 2021
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Spider-Man: Un nuevo universo",
+    "original": "Spider-Man: Into the Spider-Verse",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Superman",
+    "original": "Superman",
+    "anio": 1978
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Superman",
+    "original": "Superman",
+    "anio": 2025
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Superman II",
+    "original": "Superman II",
+    "anio": 1980
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Thor",
+    "original": "Thor",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "Thor: Ragnarok",
+    "original": "Thor: Ragnarok",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "X-Men",
+    "original": "X-Men",
+    "anio": 2000
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "X-Men 2",
+    "original": "X2",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Superhéroes",
+    "latino": "¡Shazam!",
+    "original": "Shazam!",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Ahora son 13",
+    "original": "Ocean's Thirteen",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Atrápame si puedes",
+    "original": "Catch Me If You Can",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Buenos muchachos",
+    "original": "Goodfellas",
+    "anio": 1990
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Caracortada",
+    "original": "Scarface",
+    "anio": 1983
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Casino",
+    "original": "Casino",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Ciudad de Dios",
+    "original": "Cidade de Deus",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Colateral",
+    "original": "Collateral",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Dragón rojo",
+    "original": "Red Dragon",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Drive: El escape",
+    "original": "Drive",
+    "anio": 2011
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "El club de la pelea",
+    "original": "Fight Club",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "El gran truco",
+    "original": "The Prestige",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "El irlandés",
+    "original": "The Irishman",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "El lobo de Wall Street",
+    "original": "The Wolf of Wall Street",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "El padrino",
+    "original": "The Godfather",
+    "anio": 1972
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "El padrino II",
+    "original": "The Godfather Part II",
+    "anio": 1974
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "El plan perfecto",
+    "original": "Inside Man",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "El secreto de sus ojos",
+    "original": "El secreto de sus ojos",
+    "anio": 2009
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "El silencio de los inocentes",
+    "original": "The Silence of the Lambs",
+    "anio": 1991
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "El tercer hombre",
+    "original": "The Third Man",
+    "anio": 1949
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Entre navajas y secretos",
+    "original": "Knives Out",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Glass Onion: Un misterio de Knives Out",
+    "original": "Glass Onion: A Knives Out Mystery",
+    "anio": 2022
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Hannibal",
+    "original": "Hannibal",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Insomnia",
+    "original": "Insomnia",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Intriga",
+    "original": "Prisoners",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "La gran estafa",
+    "original": "Ocean's Eleven",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "La isla siniestra",
+    "original": "Shutter Island",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "La nueva gran estafa",
+    "original": "Ocean's Twelve",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Los infiltrados",
+    "original": "The Departed",
+    "anio": 2006
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Los intocables",
+    "original": "The Untouchables",
+    "anio": 1987
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Los sospechosos de siempre",
+    "original": "The Usual Suspects",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Memento",
+    "original": "Memento",
+    "anio": 2000
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Memorias de un asesino",
+    "original": "Salinui chueok",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Oldboy: Cinco días para vengarse",
+    "original": "Oldeuboi",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Parásitos",
+    "original": "Gisaengchung",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Pecados capitales",
+    "original": "Se7en",
+    "anio": 1995
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Perdida",
+    "original": "Gone Girl",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Perros de reserva",
+    "original": "Reservoir Dogs",
+    "anio": 1992
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Primicia mortal",
+    "original": "Nightcrawler",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Relatos salvajes",
+    "original": "Relatos salvajes",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Río místico",
+    "original": "Mystic River",
+    "anio": 2003
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Sicario: Tierra de nadie",
+    "original": "Sicario",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Sin lugar para los débiles",
+    "original": "No Country for Old Men",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Tiempos violentos",
+    "original": "Pulp Fiction",
+    "anio": 1994
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Tropa de élite",
+    "original": "Tropa de Elite",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Suspenso y crimen",
+    "latino": "Zodiaco",
+    "original": "Zodiac",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Actividad paranormal",
+    "original": "Paranormal Activity",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Carrie",
+    "original": "Carrie",
+    "anio": 1976
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Cementerio de mascotas",
+    "original": "Pet Sematary",
+    "anio": 1989
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Chucky: El muñeco diabólico",
+    "original": "Child's Play",
+    "anio": 1988
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Drácula de Bram Stoker",
+    "original": "Bram Stoker's Dracula",
+    "anio": 1992
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Déjame entrar",
+    "original": "Låt den rätte komma in",
+    "anio": 2008
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El aro",
+    "original": "The Ring",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El conjuro",
+    "original": "The Conjuring",
+    "anio": 2013
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El conjuro 2",
+    "original": "The Conjuring 2",
+    "anio": 2016
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El descenso",
+    "original": "The Descent",
+    "anio": 2005
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El exorcista",
+    "original": "The Exorcist",
+    "anio": 1973
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El hombre invisible",
+    "original": "The Invisible Man",
+    "anio": 2020
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El juego del miedo",
+    "original": "Saw",
+    "anio": 2004
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El legado del diablo",
+    "original": "Hereditary",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El proyecto de la bruja de Blair",
+    "original": "The Blair Witch Project",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El resplandor",
+    "original": "The Shining",
+    "anio": 1980
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El sexto sentido",
+    "original": "The Sixth Sense",
+    "anio": 1999
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "El teléfono negro",
+    "original": "The Black Phone",
+    "anio": 2021
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Eso",
+    "original": "It",
+    "anio": 2017
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Eso: Capítulo dos",
+    "original": "It Chapter Two",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Está detrás de ti",
+    "original": "It Follows",
+    "anio": 2014
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Exterminio",
+    "original": "28 Days Later",
+    "anio": 2002
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Halloween",
+    "original": "Halloween",
+    "anio": 1978
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "La bruja",
+    "original": "The Witch",
+    "anio": 2015
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "La cosa del otro mundo",
+    "original": "The Thing",
+    "anio": 1982
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "La masacre de Texas",
+    "original": "The Texas Chain Saw Massacre",
+    "anio": 1974
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "La mosca",
+    "original": "The Fly",
+    "anio": 1986
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "La noche del demonio",
+    "original": "Insidious",
+    "anio": 2010
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "La profecía",
+    "original": "The Omen",
+    "anio": 1976
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Los otros",
+    "original": "The Others",
+    "anio": 2001
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Los pájaros",
+    "original": "The Birds",
+    "anio": 1963
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Midsommar: El terror no espera la noche",
+    "original": "Midsommar",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Nosotros",
+    "original": "Us",
+    "anio": 2019
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Pesadilla en la calle Elm",
+    "original": "A Nightmare on Elm Street",
+    "anio": 1984
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Poltergeist: Juegos diabólicos",
+    "original": "Poltergeist",
+    "anio": 1982
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Psicosis",
+    "original": "Psycho",
+    "anio": 1960
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "REC",
+    "original": "[REC]",
+    "anio": 2007
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Scream: Grita antes de morir",
+    "original": "Scream",
+    "anio": 1996
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Sonríe",
+    "original": "Smile",
+    "anio": 2022
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Sonríe 2",
+    "original": "Smile 2",
+    "anio": 2024
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Tiburón",
+    "original": "Jaws",
+    "anio": 1975
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Un lugar en silencio",
+    "original": "A Quiet Place",
+    "anio": 2018
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Un lugar en silencio: Parte II",
+    "original": "A Quiet Place Part II",
+    "anio": 2020
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "Viernes 13",
+    "original": "Friday the 13th",
+    "anio": 1980
+  },
+  {
+    "tipo": "PELICULAS",
+    "genero": "Terror",
+    "latino": "¡Huye!",
+    "original": "Get Out",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "24",
+    "original": "24",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Alias",
+    "original": "Alias",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Berlin Station",
+    "original": "Berlin Station",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Burn Notice",
+    "original": "Burn Notice",
+    "anio": 2007
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Búsqueda implacable",
+    "original": "Taken",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Chuck",
+    "original": "Chuck",
+    "anio": 2007
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Condor",
+    "original": "Condor",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Covert Affairs",
+    "original": "Covert Affairs",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "División Miami",
+    "original": "Miami Vice",
+    "anio": 1984
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "El agente nocturno",
+    "original": "The Night Agent",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "El auto fantástico",
+    "original": "Knight Rider",
+    "anio": 1982
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "El novato",
+    "original": "The Recruit",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "El tirador",
+    "original": "Shooter",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "El viejo",
+    "original": "The Old Man",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "El último barco",
+    "original": "The Last Ship",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Fauda",
+    "original": "Fauda",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Guardaespaldas",
+    "original": "Bodyguard",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Hawaii Five-0",
+    "original": "Hawaii Five-0",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Homeland",
+    "original": "Homeland",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Jack Ryan",
+    "original": "Jack Ryan",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Killing Eve",
+    "original": "Killing Eve",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "La Femme Nikita",
+    "original": "La Femme Nikita",
+    "anio": 1997
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "La justiciera",
+    "original": "The Equalizer",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "La lista negra",
+    "original": "The Blacklist",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "La lista terminal",
+    "original": "The Terminal List",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "La unidad",
+    "original": "The Unit",
+    "anio": 2006
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Ladrón de guante blanco",
+    "original": "White Collar",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Leverage",
+    "original": "Leverage",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Lobo del aire",
+    "original": "Airwolf",
+    "anio": 1984
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Los magníficos",
+    "original": "The A-Team",
+    "anio": 1983
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Los profesionales",
+    "original": "The Professionals",
+    "anio": 1977
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "MacGyver",
+    "original": "MacGyver",
+    "anio": 1985
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "MacGyver",
+    "original": "MacGyver",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Magnum P.I.",
+    "original": "Magnum P.I.",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Magnum, P.I.",
+    "original": "Magnum, P.I.",
+    "anio": 1980
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Nikita",
+    "original": "Nikita",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Oficina de infiltrados",
+    "original": "The Bureau",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Person of Interest",
+    "original": "Person of Interest",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Prison Break",
+    "original": "Prison Break",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Punto ciego",
+    "original": "Blindspot",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Quantico",
+    "original": "Quantico",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Reacher",
+    "original": "Reacher",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "S.W.A.T.",
+    "original": "S.W.A.T.",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Scorpion",
+    "original": "Scorpion",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "SEAL Team",
+    "original": "SEAL Team",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Slow Horses",
+    "original": "Slow Horses",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Sr. y Sra. Smith",
+    "original": "Mr. & Mrs. Smith",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Strike Back",
+    "original": "Strike Back",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "Teherán",
+    "original": "Tehran",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Acción y espionaje",
+    "latino": "The Americans",
+    "original": "The Americans",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Amphibia",
+    "original": "Amphibia",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Arcane",
+    "original": "Arcane",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Archer",
+    "original": "Archer",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Ataque a los titanes",
+    "original": "Shingeki no Kyojin",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Avatar: La leyenda de Aang",
+    "original": "Avatar: The Last Airbender",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Batman: La serie animada",
+    "original": "Batman: The Animated Series",
+    "anio": 1992
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Ben 10",
+    "original": "Ben 10",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Bleach",
+    "original": "Bleach",
+    "anio": 2004
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Bluey",
+    "original": "Bluey",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Bob Esponja",
+    "original": "SpongeBob SquarePants",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Bob's Burgers",
+    "original": "Bob's Burgers",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "BoJack Horseman",
+    "original": "BoJack Horseman",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Castlevania",
+    "original": "Castlevania",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Coraje, el perro cobarde",
+    "original": "Courage the Cowardly Dog",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Cowboy Bebop",
+    "original": "Cowboy Bebop",
+    "anio": 1998
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Death Note",
+    "original": "Death Note",
+    "anio": 2006
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Demon Slayer",
+    "original": "Kimetsu no Yaiba",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Dragon Ball",
+    "original": "Dragon Ball",
+    "anio": 1986
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Dragon Ball Super",
+    "original": "Dragon Ball Super",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Dragon Ball Z",
+    "original": "Dragon Ball Z",
+    "anio": 1989
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Ed, Edd y Eddy",
+    "original": "Ed, Edd n Eddy",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "El laboratorio de Dexter",
+    "original": "Dexter's Laboratory",
+    "anio": 1996
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Fullmetal Alchemist: Brotherhood",
+    "original": "Hagane no Renkinjutsushi: Fullmetal Alchemist",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Futurama",
+    "original": "Futurama",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Gravity Falls: Un verano de misterios",
+    "original": "Gravity Falls",
+    "anio": 2012
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Hora de aventura",
+    "original": "Adventure Time",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Hunter × Hunter",
+    "original": "Hunter × Hunter",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Invencible",
+    "original": "Invincible",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Jujutsu Kaisen",
+    "original": "Jujutsu Kaisen",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "La casa búho",
+    "original": "The Owl House",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "La leyenda de Korra",
+    "original": "The Legend of Korra",
+    "anio": 2012
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Las chicas superpoderosas",
+    "original": "The Powerpuff Girls",
+    "anio": 1998
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Liga de la justicia",
+    "original": "Justice League",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Los jóvenes titanes",
+    "original": "Teen Titans",
+    "anio": 2003
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Los reyes de la colina",
+    "original": "King of the Hill",
+    "anio": 1997
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Los Simpson",
+    "original": "The Simpsons",
+    "anio": 1989
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Más allá del jardín",
+    "original": "Over the Garden Wall",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Naruto",
+    "original": "Naruto",
+    "anio": 2002
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Naruto: Shippuden",
+    "original": "Naruto: Shippuden",
+    "anio": 2007
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Neon Genesis Evangelion",
+    "original": "Shin Seiki Evangelion",
+    "anio": 1995
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "One Piece",
+    "original": "One Piece",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Padre de familia",
+    "original": "Family Guy",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Rick y Morty",
+    "original": "Rick and Morty",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Samurai Jack",
+    "original": "Samurai Jack",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "South Park",
+    "original": "South Park",
+    "anio": 1997
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Steven Universe",
+    "original": "Steven Universe",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Un padre de familia",
+    "original": "American Dad!",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "Un show más",
+    "original": "Regular Show",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "X-Men",
+    "original": "X-Men: The Animated Series",
+    "anio": 1992
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Animación y anime",
+    "latino": "X-Men '97",
+    "original": "X-Men '97",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "12 monos",
+    "original": "12 Monkeys",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "1899",
+    "original": "1899",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Ahsoka",
+    "original": "Ahsoka",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Altered Carbon",
+    "original": "Altered Carbon",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Andor",
+    "original": "Andor",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Babylon 5",
+    "original": "Babylon 5",
+    "anio": 1994
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Battlestar Galactica",
+    "original": "Battlestar Galactica",
+    "anio": 2004
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Black Mirror",
+    "original": "Black Mirror",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Continuum",
+    "original": "Continuum",
+    "anio": 2012
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Dark",
+    "original": "Dark",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Devs",
+    "original": "Devs",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Doctor Who",
+    "original": "Doctor Who",
+    "anio": 1963
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Doctor Who",
+    "original": "Doctor Who",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "El hombre en el castillo",
+    "original": "The Man in the High Castle",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "El problema de los 3 cuerpos",
+    "original": "3 Body Problem",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Fallout",
+    "original": "Fallout",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Farscape",
+    "original": "Farscape",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Firefly",
+    "original": "Firefly",
+    "anio": 2002
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Fringe",
+    "original": "Fringe",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Fundación",
+    "original": "Foundation",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Humans",
+    "original": "Humans",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "La dimensión desconocida",
+    "original": "The Twilight Zone",
+    "anio": 1959
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "La periferia",
+    "original": "The Peripheral",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Los 100",
+    "original": "The 100",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Los expedientes secretos X",
+    "original": "The X-Files",
+    "anio": 1993
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Mr. Robot",
+    "original": "Mr. Robot",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Orphan Black",
+    "original": "Orphan Black",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Para toda la humanidad",
+    "original": "For All Mankind",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Perdidos",
+    "original": "Lost",
+    "anio": 2004
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Rumbo a lo desconocido",
+    "original": "The Outer Limits",
+    "anio": 1963
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Sense8",
+    "original": "Sense8",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Separación",
+    "original": "Severance",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Silo",
+    "original": "Silo",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Star Trek: Deep Space Nine",
+    "original": "Star Trek: Deep Space Nine",
+    "anio": 1993
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Star Trek: Discovery",
+    "original": "Star Trek: Discovery",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Star Trek: Enterprise",
+    "original": "Star Trek: Enterprise",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Star Trek: Picard",
+    "original": "Star Trek: Picard",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Star Trek: Strange New Worlds",
+    "original": "Star Trek: Strange New Worlds",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Star Trek: Voyager",
+    "original": "Star Trek: Voyager",
+    "anio": 1995
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Stargate Atlantis",
+    "original": "Stargate Atlantis",
+    "anio": 2004
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Stargate SG-1",
+    "original": "Stargate SG-1",
+    "anio": 1997
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Stargate Universe",
+    "original": "Stargate Universe",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "The Expanse",
+    "original": "The Expanse",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "The Mandalorian",
+    "original": "The Mandalorian",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Torchwood",
+    "original": "Torchwood",
+    "anio": 2006
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Upload",
+    "original": "Upload",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Viaje a las estrellas",
+    "original": "Star Trek",
+    "anio": 1966
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Viaje a las estrellas: La nueva generación",
+    "original": "Star Trek: The Next Generation",
+    "anio": 1987
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Viajeros",
+    "original": "Travelers",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Ciencia ficción",
+    "latino": "Westworld",
+    "original": "Westworld",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "30 Rock",
+    "original": "30 Rock",
+    "anio": 2006
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Abbott Elementary",
+    "original": "Abbott Elementary",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Arrested Development",
+    "original": "Arrested Development",
+    "anio": 2003
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Blackadder",
+    "original": "Blackadder",
+    "anio": 1983
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Brooklyn Nine-Nine",
+    "original": "Brooklyn Nine-Nine",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Cheers",
+    "original": "Cheers",
+    "anio": 1982
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Community",
+    "original": "Community",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Cosas de familia",
+    "original": "Family Matters",
+    "anio": 1989
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Curb Your Enthusiasm",
+    "original": "Curb Your Enthusiasm",
+    "anio": 2000
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Cómo conocí a tu madre",
+    "original": "How I Met Your Mother",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Derry Girls",
+    "original": "Derry Girls",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Dos hombres y medio",
+    "original": "Two and a Half Men",
+    "anio": 2003
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "El buen lugar",
+    "original": "The Good Place",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "El joven Sheldon",
+    "original": "Young Sheldon",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "El príncipe del rap",
+    "original": "The Fresh Prince of Bel-Air",
+    "anio": 1990
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "El rey de Queens",
+    "original": "The King of Queens",
+    "anio": 1998
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "El show de los 70",
+    "original": "That '70s Show",
+    "anio": 1998
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Familia moderna",
+    "original": "Modern Family",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Fawlty Towers",
+    "original": "Fawlty Towers",
+    "anio": 1975
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Fleabag",
+    "original": "Fleabag",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Frasier",
+    "original": "Frasier",
+    "anio": 1993
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Friends",
+    "original": "Friends",
+    "anio": 1994
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Fuller House",
+    "original": "Fuller House",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "It's Always Sunny in Philadelphia",
+    "original": "It's Always Sunny in Philadelphia",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "La maravillosa Sra. Maisel",
+    "original": "The Marvelous Mrs. Maisel",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "La oficina",
+    "original": "The Office",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "La teoría del Big Bang",
+    "original": "The Big Bang Theory",
+    "anio": 2007
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Lo que hacemos en las sombras",
+    "original": "What We Do in the Shadows",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Los años dorados",
+    "original": "The Golden Girls",
+    "anio": 1985
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Malcolm el de en medio",
+    "original": "Malcolm in the Middle",
+    "anio": 2000
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Mejorando la casa",
+    "original": "Home Improvement",
+    "anio": 1991
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Monty Python's Flying Circus",
+    "original": "Monty Python's Flying Circus",
+    "anio": 1969
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Mr. Bean",
+    "original": "Mr. Bean",
+    "anio": 1990
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "New Girl",
+    "original": "New Girl",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Parks and Recreation",
+    "original": "Parks and Recreation",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Paso a paso",
+    "original": "Step by Step",
+    "anio": 1991
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Schitt's Creek",
+    "original": "Schitt's Creek",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Scrubs",
+    "original": "Scrubs",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Seinfeld",
+    "original": "Seinfeld",
+    "anio": 1989
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Sex Education",
+    "original": "Sex Education",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Silicon Valley",
+    "original": "Silicon Valley",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Solo asesinatos en el edificio",
+    "original": "Only Murders in the Building",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Superstore",
+    "original": "Superstore",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Ted Lasso",
+    "original": "Ted Lasso",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "The IT Crowd",
+    "original": "The IT Crowd",
+    "anio": 2006
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "The Office",
+    "original": "The Office",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Todo el mundo quiere a Raymond",
+    "original": "Everybody Loves Raymond",
+    "anio": 1996
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Tres por tres",
+    "original": "Full House",
+    "anio": 1987
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Veep",
+    "original": "Veep",
+    "anio": 2012
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Comedia",
+    "latino": "Yo amo a Lucy",
+    "original": "I Love Lucy",
+    "anio": 1951
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Animal Kingdom",
+    "original": "Animal Kingdom",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Bajo escucha",
+    "original": "The Wire",
+    "anio": 2002
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Banshee",
+    "original": "Banshee",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Better Call Saul",
+    "original": "Better Call Saul",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Boardwalk Empire",
+    "original": "Boardwalk Empire",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Bones",
+    "original": "Bones",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Bosch",
+    "original": "Bosch",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Bosch: Legacy",
+    "original": "Bosch: Legacy",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Breaking Bad",
+    "original": "Breaking Bad",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Broadchurch",
+    "original": "Broadchurch",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Castle",
+    "original": "Castle",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "CSI: Investigación criminal",
+    "original": "CSI: Crime Scene Investigation",
+    "anio": 2000
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "CSI: Miami",
+    "original": "CSI: Miami",
+    "anio": 2002
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "CSI: NY",
+    "original": "CSI: NY",
+    "anio": 2004
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Dexter",
+    "original": "Dexter",
+    "anio": 2006
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Dexter: New Blood",
+    "original": "Dexter: New Blood",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "El mentalista",
+    "original": "The Mentalist",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "El novato",
+    "original": "The Rookie",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Fargo",
+    "original": "Fargo",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Gomorra",
+    "original": "Gomorrah",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Hannibal",
+    "original": "Hannibal",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Happy Valley",
+    "original": "Happy Valley",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Hijos de la anarquía",
+    "original": "Sons of Anarchy",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Justified",
+    "original": "Justified",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Justified: City Primeval",
+    "original": "Justified: City Primeval",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "La ley y el orden",
+    "original": "Law & Order",
+    "anio": 1990
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "La ley y el orden: Unidad de víctimas especiales",
+    "original": "Law & Order: Special Victims Unit",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "La noche de",
+    "original": "The Night Of",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Line of Duty",
+    "original": "Line of Duty",
+    "anio": 2012
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Los Soprano",
+    "original": "The Sopranos",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Luther",
+    "original": "Luther",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Mayans M.C.",
+    "original": "Mayans M.C.",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Mentes criminales",
+    "original": "Criminal Minds",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Mindhunter",
+    "original": "Mindhunter",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Narcos",
+    "original": "Narcos",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Narcos: México",
+    "original": "Narcos: Mexico",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "NCIS",
+    "original": "NCIS",
+    "anio": 2003
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Oz",
+    "original": "Oz",
+    "anio": 1997
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Peaky Blinders",
+    "original": "Peaky Blinders",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Power",
+    "original": "Power",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Power Book II: Ghost",
+    "original": "Power Book II: Ghost",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Ray Donovan",
+    "original": "Ray Donovan",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Romanzo criminale",
+    "original": "Romanzo criminale",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Sherlock",
+    "original": "Sherlock",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Snowfall",
+    "original": "Snowfall",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Suburra: Sangre sobre Roma",
+    "original": "Suburra: Blood on Rome",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "The Shield",
+    "original": "The Shield",
+    "anio": 2002
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "The Sinner",
+    "original": "The Sinner",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "Top Boy",
+    "original": "Top Boy",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y crimen",
+    "latino": "True Detective",
+    "original": "True Detective",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "1883",
+    "original": "1883",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "1923",
+    "original": "1923",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Big Little Lies",
+    "original": "Big Little Lies",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Bridgerton",
+    "original": "Bridgerton",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Chernobyl",
+    "original": "Chernobyl",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Deadwood",
+    "original": "Deadwood",
+    "anio": 2004
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Downton Abbey",
+    "original": "Downton Abbey",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "El cuento de la criada",
+    "original": "The Handmaid's Tale",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "El oso",
+    "original": "The Bear",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "El Pacífico",
+    "original": "The Pacific",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "El último reino",
+    "original": "The Last Kingdom",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Euforia",
+    "original": "Euphoria",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Friday Night Lights",
+    "original": "Friday Night Lights",
+    "anio": 2006
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Gambito de dama",
+    "original": "The Queen's Gambit",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Generation Kill",
+    "original": "Generation Kill",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Gente normal",
+    "original": "Normal People",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Gossip Girl",
+    "original": "Gossip Girl",
+    "anio": 2007
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Hell on Wheels",
+    "original": "Hell on Wheels",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Hermanos de sangre",
+    "original": "Band of Brothers",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "La corona",
+    "original": "The Crown",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "La edad dorada",
+    "original": "The Gilded Age",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "La reina Charlotte: Una historia de Bridgerton",
+    "original": "Queen Charlotte: A Bridgerton Story",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Las chicas Gilmore",
+    "original": "Gilmore Girls",
+    "anio": 2000
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Las cosas por limpiar",
+    "original": "Maid",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Longmire",
+    "original": "Longmire",
+    "anio": 2012
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Los amos del aire",
+    "original": "Masters of the Air",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Los Borgia",
+    "original": "The Borgias",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Los Tudor",
+    "original": "The Tudors",
+    "anio": 2007
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Mad Men",
+    "original": "Mad Men",
+    "anio": 2007
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Marco Polo",
+    "original": "Marco Polo",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "One Tree Hill",
+    "original": "One Tree Hill",
+    "anio": 2003
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Outlander",
+    "original": "Outlander",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Parenthood",
+    "original": "Parenthood",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Pequeños fuegos por todas partes",
+    "original": "Little Fires Everywhere",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Poco ortodoxa",
+    "original": "Unorthodox",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Poldark",
+    "original": "Poldark",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Roma",
+    "original": "Rome",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Seis pies bajo tierra",
+    "original": "Six Feet Under",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Shōgun",
+    "original": "Shōgun",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Sin Dios",
+    "original": "Godless",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Skins",
+    "original": "Skins",
+    "anio": 2007
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Spartacus",
+    "original": "Spartacus",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Sucesión",
+    "original": "Succession",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "The O.C.",
+    "original": "The O.C.",
+    "anio": 2003
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "This Is Us",
+    "original": "This Is Us",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Velas negras",
+    "original": "Black Sails",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Victoria",
+    "original": "Victoria",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Vikingos",
+    "original": "Vikings",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Vikings: Valhalla",
+    "original": "Vikings: Valhalla",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Drama y época",
+    "latino": "Yellowstone",
+    "original": "Yellowstone",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "American Gods",
+    "original": "American Gods",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "American Horror Story",
+    "original": "American Horror Story",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Ash vs Evil Dead",
+    "original": "Ash vs Evil Dead",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Bates Motel",
+    "original": "Bates Motel",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Buenos presagios",
+    "original": "Good Omens",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Buffy, la cazavampiros",
+    "original": "Buffy the Vampire Slayer",
+    "anio": 1997
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Castle Rock",
+    "original": "Castle Rock",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Channel Zero",
+    "original": "Channel Zero",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Diarios de vampiros",
+    "original": "The Vampire Diaries",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "El exorcista",
+    "original": "The Exorcist",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "El señor de los anillos: Los anillos de poder",
+    "original": "The Lord of the Rings: The Rings of Power",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "El terror",
+    "original": "The Terror",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Entrevista con el vampiro",
+    "original": "Interview with the Vampire",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Evil",
+    "original": "Evil",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Fear the Walking Dead",
+    "original": "Fear the Walking Dead",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "From",
+    "original": "From",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Grimm",
+    "original": "Grimm",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Hechiceras",
+    "original": "Charmed",
+    "anio": 1998
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Hércules: Los viajes legendarios",
+    "original": "Hercules: The Legendary Journeys",
+    "anio": 1995
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Juego de tronos",
+    "original": "Game of Thrones",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "La casa del dragón",
+    "original": "House of the Dragon",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "La caída de la casa Usher",
+    "original": "The Fall of the House of Usher",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "La leyenda del buscador",
+    "original": "Legend of the Seeker",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "La maldición de Bly Manor",
+    "original": "The Haunting of Bly Manor",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "La maldición de Hill House",
+    "original": "The Haunting of Hill House",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "La materia oscura",
+    "original": "His Dark Materials",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "La rueda del tiempo",
+    "original": "The Wheel of Time",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Legacies",
+    "original": "Legacies",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Locke & Key",
+    "original": "Locke & Key",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Los magos",
+    "original": "The Magicians",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Los originales",
+    "original": "The Originals",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Lucifer",
+    "original": "Lucifer",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Merlina",
+    "original": "Wednesday",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Merlín",
+    "original": "Merlin",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Misa de medianoche",
+    "original": "Midnight Mass",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Penny Dreadful",
+    "original": "Penny Dreadful",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Sangre verdadera",
+    "original": "True Blood",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Sobrenatural",
+    "original": "Supernatural",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Sombra y hueso",
+    "original": "Shadow and Bone",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Stranger Things",
+    "original": "Stranger Things",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Teen Wolf",
+    "original": "Teen Wolf",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "The Last of Us",
+    "original": "The Last of Us",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "The Sandman",
+    "original": "The Sandman",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "The Strain",
+    "original": "The Strain",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "The Walking Dead",
+    "original": "The Walking Dead",
+    "anio": 2010
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "The Witcher",
+    "original": "The Witcher",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Xena: La princesa guerrera",
+    "original": "Xena: Warrior Princess",
+    "anio": 1995
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Yellowjackets",
+    "original": "Yellowjackets",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Ángel",
+    "original": "Angel",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Fantasía y terror",
+    "latino": "Érase una vez",
+    "original": "Once Upon a Time",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Al fondo hay sitio",
+    "original": "Al fondo hay sitio",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Antidisturbios",
+    "original": "Antidisturbios",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Aquí no hay quien viva",
+    "original": "Aquí no hay quien viva",
+    "anio": 2003
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Berlín",
+    "original": "Berlín",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Café con aroma de mujer",
+    "original": "Café con aroma de mujer",
+    "anio": 1994
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Club de Cuervos",
+    "original": "Club de Cuervos",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Control Z",
+    "original": "Control Z",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Cuéntame cómo pasó",
+    "original": "Cuéntame cómo pasó",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "División Palermo",
+    "original": "División Palermo",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El barco",
+    "original": "El barco",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El cartel de los sapos",
+    "original": "El cartel de los sapos",
+    "anio": 2008
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El Chapulín Colorado",
+    "original": "El Chapulín Colorado",
+    "anio": 1973
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El Chavo del 8",
+    "original": "El Chavo del 8",
+    "anio": 1973
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El cuerpo en llamas",
+    "original": "El cuerpo en llamas",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El encargado",
+    "original": "El encargado",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El inocente",
+    "original": "El inocente",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El internado",
+    "original": "El internado",
+    "anio": 2007
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El marginal",
+    "original": "El marginal",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El ministerio del tiempo",
+    "original": "El ministerio del tiempo",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El reino",
+    "original": "El reino",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El señor de los cielos",
+    "original": "El señor de los cielos",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "El tiempo entre costuras",
+    "original": "El tiempo entre costuras",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Fariña",
+    "original": "Fariña",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Gran Hotel",
+    "original": "Gran Hotel",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Hierro",
+    "original": "Hierro",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Isabel",
+    "original": "Isabel",
+    "anio": 2012
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "La casa de las flores",
+    "original": "La casa de las flores",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "La casa de papel",
+    "original": "La casa de papel",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "La chica de nieve",
+    "original": "La chica de nieve",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "La familia P. Luche",
+    "original": "La familia P. Luche",
+    "anio": 2002
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "La ley del corazón",
+    "original": "La ley del corazón",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "La que se avecina",
+    "original": "La que se avecina",
+    "anio": 2007
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "La reina del sur",
+    "original": "La reina del sur",
+    "anio": 2011
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Las chicas del cable",
+    "original": "Las chicas del cable",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Los hombres de Paco",
+    "original": "Los hombres de Paco",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Los simuladores",
+    "original": "Los simuladores",
+    "anio": 2002
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Monarca",
+    "original": "Monarca",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Okupas",
+    "original": "Okupas",
+    "anio": 2000
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Pablo Escobar: El patrón del mal",
+    "original": "El patrón del mal",
+    "anio": 2012
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Pasión de gavilanes",
+    "original": "Pasión de gavilanes",
+    "anio": 2003
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Patria",
+    "original": "Patria",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Pedro el escamoso",
+    "original": "Pedro el escamoso",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Sin tetas no hay paraíso",
+    "original": "Sin tetas no hay paraíso",
+    "anio": 2006
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Un gallo para Esculapio",
+    "original": "Un gallo para Esculapio",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Vecinos",
+    "original": "Vecinos",
+    "anio": 2005
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Velvet",
+    "original": "Velvet",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Vis a vis",
+    "original": "Vis a vis",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Yo soy Betty, la fea",
+    "original": "Yo soy Betty, la fea",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "¿Quién mató a Sara?",
+    "original": "¿Quién mató a Sara?",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Latinas y españolas",
+    "latino": "Élite",
+    "original": "Élite",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "A la caza de espíritus malignos",
+    "original": "The Uncanny Counter",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Alice in Borderland",
+    "original": "Imawa no Kuni no Alice",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Alquimia de almas",
+    "original": "Alchemy of Souls",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Aquel año nuestro",
+    "original": "Our Beloved Summer",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Aterrizaje de emergencia en tu corazón",
+    "original": "Sarangui bulsichak",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Beyond Evil",
+    "original": "Beyond Evil",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "D.P.",
+    "original": "D.P.",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Descendientes del sol",
+    "original": "Descendants of the Sun",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Dulce hogar",
+    "original": "Sweet Home",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "El amor es como el chachachá",
+    "original": "Hometown Cha-Cha-Cha",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "El juego del calamar",
+    "original": "Ojingeo geim",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Estamos muertos",
+    "original": "Jigeum uri hakgyoneun",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Está bien no estar bien",
+    "original": "It's Okay to Not Be Okay",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Gannibal",
+    "original": "Gannibal",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Goblin: El solitario ser inmortal",
+    "original": "Goblin",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Healer",
+    "original": "Healer",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Hospital Playlist",
+    "original": "Hospital Playlist",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Hotel Del Luna",
+    "original": "Hotel Del Luna",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Itaewon Class",
+    "original": "Itaewon Class",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Kingdom",
+    "original": "Kingdom",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "La cantina de medianoche",
+    "original": "Midnight Diner",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "La flor del mal",
+    "original": "Flower of Evil",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "La gloria",
+    "original": "Deo geullori",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "La reina de las lágrimas",
+    "original": "Queen of Tears",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Los chicos son mejores que las flores",
+    "original": "Boys Over Flowers",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Lovely Runner",
+    "original": "Lovely Runner",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Mi amor de las estrellas",
+    "original": "My Love from the Star",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Mi nombre",
+    "original": "My Name",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Mi señor",
+    "original": "My Mister",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Moon Lovers: Scarlet Heart Ryeo",
+    "original": "Moon Lovers: Scarlet Heart Ryeo",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Mouse",
+    "original": "Mouse",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Moving",
+    "original": "Moving",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Mr. Queen",
+    "original": "Mr. Queen",
+    "anio": 2020
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Mr. Sunshine",
+    "original": "Mr. Sunshine",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Mudanzas al cielo",
+    "original": "Move to Heaven",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Primer amor",
+    "original": "First Love Hatsukoi",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Prison Playbook",
+    "original": "Prison Playbook",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Propuesta laboral",
+    "original": "Business Proposal",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Respuesta 1988",
+    "original": "Reply 1988",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Sabuesos",
+    "original": "Bloodhounds",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Santuario",
+    "original": "Sanctuary",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Señal",
+    "original": "Signal",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Stranger",
+    "original": "Stranger",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Taxi Driver",
+    "original": "Taxi Driver",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "The Red Sleeve",
+    "original": "The Red Sleeve",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Una tienda para asesinos",
+    "original": "A Shop for Killers",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Veinticinco, veintiuno",
+    "original": "Twenty-Five Twenty-One",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Vincenzo",
+    "original": "Vincenzo",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Weak Hero Class 1",
+    "original": "Weak Hero Class 1",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Series coreanas y asiáticas",
+    "latino": "Woo, una abogada extraordinaria",
+    "original": "Isanghan byeonhosa U Yeong-u",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Agatha en todas partes",
+    "original": "Agatha All Along",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Agent Carter",
+    "original": "Agent Carter",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Agents of S.H.I.E.L.D.",
+    "original": "Agents of S.H.I.E.L.D.",
+    "anio": 2013
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Arrow",
+    "original": "Arrow",
+    "anio": 2012
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Batman",
+    "original": "Batman",
+    "anio": 1966
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Black Lightning",
+    "original": "Black Lightning",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Caballero Luna",
+    "original": "Moon Knight",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Cazadora de reliquias",
+    "original": "Relic Hunter",
+    "anio": 1999
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Daredevil",
+    "original": "Daredevil",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Doom Patrol",
+    "original": "Doom Patrol",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Echo",
+    "original": "Echo",
+    "anio": 2024
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "El increíble Hulk",
+    "original": "The Incredible Hulk",
+    "anio": 1977
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Eureka",
+    "original": "Eureka",
+    "anio": 2006
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Falcon y el Soldado del Invierno",
+    "original": "The Falcon and the Winter Soldier",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Gen V",
+    "original": "Gen V",
+    "anio": 2023
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Gotham",
+    "original": "Gotham",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Héroes",
+    "original": "Heroes",
+    "anio": 2006
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Iron Fist",
+    "original": "Iron Fist",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Jessica Jones",
+    "original": "Jessica Jones",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "La cosa del pantano",
+    "original": "Swamp Thing",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "La mujer maravilla",
+    "original": "Wonder Woman",
+    "anio": 1975
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Las aventuras de Simbad",
+    "original": "The Adventures of Sinbad",
+    "anio": 1996
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Las aventuras del joven Indiana Jones",
+    "original": "The Young Indiana Jones Chronicles",
+    "anio": 1992
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Legión",
+    "original": "Legion",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Leyendas del mañana",
+    "original": "Legends of Tomorrow",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Lois y Clark: Las nuevas aventuras de Superman",
+    "original": "Lois & Clark: The New Adventures of Superman",
+    "anio": 1993
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Loki",
+    "original": "Loki",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Los bibliotecarios",
+    "original": "The Librarians",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Los defensores",
+    "original": "The Defenders",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Luke Cage",
+    "original": "Luke Cage",
+    "anio": 2016
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Misfits",
+    "original": "Misfits",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Ms. Marvel",
+    "original": "Ms. Marvel",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Ojo de Halcón",
+    "original": "Hawkeye",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Peacemaker",
+    "original": "Peacemaker",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Pennyworth",
+    "original": "Pennyworth",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "She-Hulk: Defensora de héroes",
+    "original": "She-Hulk: Attorney at Law",
+    "anio": 2022
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Smallville",
+    "original": "Smallville",
+    "anio": 2001
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Supergirl",
+    "original": "Supergirl",
+    "anio": 2015
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Superman & Lois",
+    "original": "Superman & Lois",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "The Adventures of Brisco County, Jr.",
+    "original": "The Adventures of Brisco County, Jr.",
+    "anio": 1993
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "The Boys",
+    "original": "The Boys",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "The Flash",
+    "original": "The Flash",
+    "anio": 1990
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "The Flash",
+    "original": "The Flash",
+    "anio": 2014
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "The Gifted",
+    "original": "The Gifted",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "The Punisher",
+    "original": "The Punisher",
+    "anio": 2017
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "The Umbrella Academy",
+    "original": "The Umbrella Academy",
+    "anio": 2019
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Titanes",
+    "original": "Titans",
+    "anio": 2018
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "WandaVision",
+    "original": "WandaVision",
+    "anio": 2021
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Warehouse 13",
+    "original": "Warehouse 13",
+    "anio": 2009
+  },
+  {
+    "tipo": "SERIES",
+    "genero": "Superhéroes y aventura",
+    "latino": "Watchmen",
+    "original": "Watchmen",
+    "anio": 2019
+  }
+]
