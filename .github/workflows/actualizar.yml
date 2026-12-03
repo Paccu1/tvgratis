@@ -10,6 +10,8 @@ on:
       - 'fuentes.txt'
       - 'vod_espanol.py'
       - 'canales_extra.m3u'
+      - 'catalogo_objetivo.json'
+      - 'catalogo_coincidencias.py'
 permissions:
   contents: read
   pages: write
@@ -209,6 +211,10 @@ jobs:
           Path('public','estadisticas.json').write_text(json.dumps(estadisticas,indent=2,ensure_ascii=False),encoding='utf-8')
           print(json.dumps(estadisticas,indent=2,ensure_ascii=False))
           PYCODE
+      - name: Crear alias internacional y reporte del catálogo
+        run: |
+          cp public/lista.m3u public/internacional.m3u
+          python3 catalogo_coincidencias.py
       - name: Guardar historial de audio
         uses: actions/cache/save@v4
         with:
